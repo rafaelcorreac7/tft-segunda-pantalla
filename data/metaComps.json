@@ -1,0 +1,6083 @@
+{
+  "schemaVersion": 1,
+  "patch": "16.24.1",
+  "tftPatch": "19.2b",
+  "isTemplate": false,
+  "updatedAt": "2026-12-26T21:00:00Z",
+  "sources": {
+    "tier": "TFT Academy, parche 19.2b",
+    "stats": "OP.GG, Platino o más, últimos 3 días al 26-12-2026",
+    "augments": "TFT Academy y BunnyMuffins, parche 19.2b"
+  },
+  "earlyItems": [
+    "Guantelete Deslumbrante",
+    "Armadura de Warmog",
+    "Espadafuria de Guinsoo",
+    "Mejora Azul",
+    "Lanza de Shojin",
+    "Último Suspiro",
+    "Armadura Pétrea"
+  ],
+  "comps": [
+    {
+      "id": "qiyana-evelynn-reroll",
+      "name": "Qiyana y Evelynn (Renegado)",
+      "archetype": "reroll",
+      "tier": "S",
+      "units": [
+        {
+          "name": "Qiyana",
+          "role": "carry",
+          "note": "Frontal, en un extremo",
+          "pos": [0, 0],
+          "items": [
+            "Filo de la Noche",
+            "Mano de la Justicia",
+            "Filo de la Muerte"
+          ]
+        },
+        {
+          "name": "Gragas",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 1],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Crownguard"
+          ]
+        },
+        {
+          "name": "Evelynn",
+          "note": "Detrás de Qiyana, mismo lado",
+          "pos": [2, 0],
+          "items": [
+            "Mano de la Justicia",
+            "Verdugo de Gigantes",
+            "Guantelete Deslumbrante"
+          ]
+        },
+        {
+          "name": "K'Sante",
+          "note": "Frontal, lado opuesto",
+          "pos": [0, 6]
+        },
+        {
+          "name": "Kennen",
+          "note": "Segunda fila",
+          "pos": [1, 6]
+        },
+        {
+          "name": "Ekko",
+          "note": "Tercera fila",
+          "pos": [2, 6]
+        },
+        {
+          "name": "Aurora",
+          "note": "Atrás. Morellonomicón",
+          "pos": [3, 0],
+          "items": [
+            "Morellonomicón",
+            "Sombrero Mortífero de Rabadon",
+            "Lanza de Shojin"
+          ]
+        },
+        {
+          "name": "Graves",
+          "note": "Atrás",
+          "pos": [3, 1]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Lillia",
+          "sellAt": "3-2",
+          "note": "Solo para desbloquear a Evelynn: 3 campeones K/DA o Renegado distintos"
+        }
+      ],
+      "carry": {
+        "unit": "Qiyana",
+        "bis": [
+          "Filo de la Noche",
+          "Mano de la Justicia",
+          "Filo de la Muerte"
+        ],
+        "substitutes": [
+          "Filo del Infinito",
+          "Guantelete de Sterak",
+          "Mangual del Guerrero"
+        ]
+      },
+      "tank": {
+        "unit": "Gragas",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Crownguard"
+        ],
+        "substitutes": [
+          "Manto del Ocaso",
+          "Juramento del Protector",
+          "Armadura de Warmog",
+          "Vesta Espinosa"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de K/DA"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Guarda copias de Qiyana y Gragas. No compres XP en 2-1.",
+          "levels": "Nivel 4 en 2-3."
+        },
+        "3": {
+          "action": "roll",
+          "economy": "Rolea solo el oro sobre 50 en nivel 6: Qiyana y Gragas a 3 estrellas.",
+          "levels": "Nivel 5 en 3-1 y nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Sigue sobre 50. Con las de coste 2 a 3 estrellas, sube a 7 y busca a Evelynn a 3.",
+          "levels": "Nivel 7 en 4-7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Invierte en XP cuando tus carries estén listos.",
+          "levels": "Nivel 8 en 5-7 y nivel 9 en 6-5."
+        }
+      },
+      "teamPlannerCode": "023f33fe4034214493fc41140f000000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Evelynn",
+        "bis": [
+          "Mano de la Justicia",
+          "Verdugo de Gigantes",
+          "Guantelete Deslumbrante"
+        ]
+      },
+      "damageProfile": "mixto",
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gragas",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 5]
+            },
+            {
+              "name": "Qiyana",
+              "pos": [1, 6],
+              "items": [
+                "Mano de la Justicia"
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Qiyana",
+              "pos": [0, 6],
+              "items": [
+                "Mano de la Justicia",
+                "Filo de la Muerte"
+              ]
+            },
+            {
+              "name": "Ekko",
+              "pos": [1, 0]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Kennen",
+              "pos": [2, 0]
+            },
+            {
+              "name": "Evelynn",
+              "pos": [2, 6],
+              "items": [
+                "Guantelete Deslumbrante"
+              ]
+            },
+            {
+              "name": "Gragas",
+              "pos": [0, 5]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Evelynn",
+              "pos": [2, 0],
+              "items": [
+                "Mano de la Justicia",
+                "Verdugo de Gigantes",
+                "Guantelete Deslumbrante"
+              ]
+            },
+            {
+              "name": "Gragas",
+              "pos": [0, 1],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Crownguard"
+              ]
+            },
+            {
+              "name": "Ekko",
+              "pos": [2, 6]
+            },
+            {
+              "name": "Aurora",
+              "pos": [3, 0],
+              "items": [
+                "Morellonomicón",
+                "Sombrero Mortífero de Rabadon",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Graves",
+              "pos": [3, 1]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 6]
+            },
+            {
+              "name": "Qiyana",
+              "pos": [0, 0],
+              "items": [
+                "Filo de la Noche",
+                "Mano de la Justicia",
+                "Filo de la Muerte"
+              ]
+            },
+            {
+              "name": "Kennen",
+              "pos": [1, 6]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.2,
+        "top4": 56.3,
+        "win": 13.5,
+        "games": 287608
+      },
+      "levelPlan": {
+        "4": "2-3",
+        "5": "3-1",
+        "6": "3-2",
+        "7": "4-7",
+        "8": "5-7",
+        "9": "6-5"
+      },
+      "playWhen": [
+        "Qiyana a 2 estrellas al llegar a 2-1",
+        "Un ítem de Qiyana ya armado",
+        "Te ofrecen Apuestas altas o Todo lo que brilla"
+      ],
+      "augments": [
+        "Apuestas altas",
+        "Todo lo que brilla",
+        "Sector de Intercambio",
+        "Solo Pétreo",
+        "Diadema de Renegado",
+        "Corona de Renegado",
+        "Reliquias Radiantes",
+        "Bolsa de Sorpresas Heroica"
+      ]
+    },
+    {
+      "id": "draven-kaisa-illbeats",
+      "name": "Draven y Kai'Sa (Illbeats)",
+      "archetype": "reroll",
+      "tier": "S",
+      "units": [
+        {
+          "name": "Draven",
+          "role": "carry",
+          "note": "Atrás, en la esquina",
+          "pos": [3, 6],
+          "items": [
+            "Mejora Azul",
+            "Mangual del Guerrero",
+            "Filo del Infinito"
+          ]
+        },
+        {
+          "name": "Braum",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 4],
+          "items": [
+            "Armadura Pétrea",
+            "Armadura de Warmog",
+            "Espíritu Firme"
+          ]
+        },
+        {
+          "name": "Kai'Sa",
+          "note": "Atrás. Guinsoo, Kraken y Último Suspiro",
+          "pos": [3, 5],
+          "items": [
+            "Último Suspiro",
+            "Furia del Kraken",
+            "Espadafuria de Guinsoo"
+          ]
+        },
+        {
+          "name": "Swain",
+          "note": "Frontal. Tanque si te disputan a Braum",
+          "pos": [0, 0]
+        },
+        {
+          "name": "Vayne",
+          "note": "Atrás. Se desbloquea en nivel 7+",
+          "pos": [3, 2]
+        },
+        {
+          "name": "Twisted Fate",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Illaoi",
+          "note": "Frontal",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Olaf",
+          "note": "Frontal",
+          "pos": [0, 2]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Gnar",
+          "sellAt": "3-2"
+        },
+        {
+          "name": "Elise",
+          "sellAt": "3-2"
+        },
+        {
+          "name": "Ekko",
+          "sellAt": "3-7"
+        }
+      ],
+      "carry": {
+        "unit": "Draven",
+        "bis": [
+          "Mejora Azul",
+          "Mangual del Guerrero",
+          "Filo del Infinito"
+        ],
+        "substitutes": [
+          "Lanza de Shojin",
+          "Filo de la Muerte",
+          "Espadafuria de Guinsoo",
+          "Sablepistola Hextech"
+        ]
+      },
+      "tank": {
+        "unit": "Braum",
+        "bis": [
+          "Armadura Pétrea",
+          "Armadura de Warmog",
+          "Espíritu Firme"
+        ],
+        "substitutes": [
+          "Apariencia Espiritual",
+          "Crownguard",
+          "Juramento del Protector"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Illbeats"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Juega Illbeats y prioriza los componentes de Draven en el carrusel.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Agrega unidades del tablero final y junta 50 de oro.",
+          "levels": "Nivel 6 en 3-2 y nivel 7 en 3-7."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea solo el oro sobre 50: Draven, Braum y Kai'Sa a 3 estrellas. Swain a 3 es un extra.",
+          "levels": "Quédate en nivel 7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Sube al terminar tus carries.",
+          "levels": "Nivel 8 en 5-5 y nivel 9 en 6-2."
+        }
+      },
+      "teamPlannerCode": "023f63fa40a43543742d405447000000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Kai'Sa",
+        "bis": [
+          "Último Suspiro",
+          "Furia del Kraken",
+          "Espadafuria de Guinsoo"
+        ]
+      },
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gnar",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 6],
+              "items": [
+                "Filo del Infinito",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 4]
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Swain",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Kai'Sa",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 6],
+              "items": [
+                "Filo del Infinito",
+                "Último Suspiro",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 4],
+              "items": [
+                "Armadura de Warmog"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Olaf",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 4],
+              "items": [
+                "Armadura Pétrea",
+                "Armadura de Warmog",
+                "Espíritu Firme"
+              ]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Kai'Sa",
+              "pos": [3, 5],
+              "items": [
+                "Último Suspiro",
+                "Furia del Kraken",
+                "Espadafuria de Guinsoo"
+              ]
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 6],
+              "items": [
+                "Mejora Azul",
+                "Mangual del Guerrero",
+                "Filo del Infinito"
+              ]
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Vayne",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Twisted Fate",
+              "pos": [3, 4]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.28,
+        "top4": 53.1,
+        "win": 15.9,
+        "games": 336869
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "3-7",
+        "8": "5-5",
+        "9": "6-2"
+      },
+      "playWhen": [
+        "Draven temprano",
+        "Emblema de Illbeats o Hidra Titánica",
+        "Componentes AD: Espadón, Arco y Lágrima"
+      ],
+      "augments": [
+        "Espada Desmedida",
+        "Todo lo que brilla",
+        "Esencia de Brilloescama",
+        "Entrega de Campeón+",
+        "Fuego Concentrado",
+        "Solo Pétreo",
+        "Legión de Tres",
+        "Forja Viviente"
+      ]
+    },
+    {
+      "id": "vayne-tirotruco-fast8",
+      "name": "Vayne (Tirotruco y Coloso)",
+      "archetype": "fast8",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Vayne",
+          "role": "carry",
+          "note": "Atrás, junto a Twisted Fate. Se desbloquea en nivel 7",
+          "pos": [3, 5],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Furia del Kraken",
+            "Verdugo de Gigantes"
+          ]
+        },
+        {
+          "name": "Zac",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea en nivel 7",
+          "pos": [0, 4],
+          "items": [
+            "Apariencia Espiritual",
+            "Juramento del Protector",
+            "Armadura Pétrea"
+          ]
+        },
+        {
+          "name": "Twisted Fate",
+          "note": "Atrás, en la esquina. Segundo carry",
+          "pos": [3, 6],
+          "items": [
+            "Sablepistola Hextech",
+            "Espadafuria de Guinsoo",
+            "Guantelete Deslumbrante"
+          ]
+        },
+        {
+          "name": "Draven",
+          "note": "Atrás. Segundo carry",
+          "pos": [3, 4],
+          "items": [
+            "Filo del Infinito",
+            "Último Suspiro",
+            "Lanza de Shojin"
+          ]
+        },
+        {
+          "name": "Yorick",
+          "note": "Frontal",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Braum",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Gnar",
+          "note": "Atrás. Guarda Guinsoo y Kraken hasta tener a Vayne",
+          "pos": [3, 0]
+        },
+        {
+          "name": "Olaf",
+          "note": "Frontal",
+          "pos": [0, 1]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Samira",
+          "sellAt": "4-2",
+          "note": "Se desbloquea con 2 ítems en Gnar; juégala en nivel 5"
+        },
+        {
+          "name": "Karthus",
+          "sellAt": "3-2"
+        },
+        {
+          "name": "Annie",
+          "sellAt": "4-2"
+        },
+        {
+          "name": "Taric",
+          "sellAt": "4-2"
+        }
+      ],
+      "carry": {
+        "unit": "Vayne",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Furia del Kraken",
+          "Verdugo de Gigantes"
+        ],
+        "substitutes": [
+          "Último Suspiro",
+          "Filo del Infinito",
+          "Filo de la Muerte"
+        ]
+      },
+      "tank": {
+        "unit": "Zac",
+        "bis": [
+          "Apariencia Espiritual",
+          "Juramento del Protector",
+          "Armadura Pétrea"
+        ],
+        "substitutes": [
+          "Armadura de Warmog",
+          "Vesta Espinosa",
+          "Espíritu Firme"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura Pentakill o AD. Guarda parejas de Rock y Tirotruco para desbloquear a Vayne.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma Colosos y Tirotrucos, como Draven.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Desbloquea a Vayne en nivel 7, pásale los ítems AD y rolea por tus carries en 8.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "En nivel 9 agrega a Pyke o Rell.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "024354374423fa43f3f6402447000000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Draven",
+        "bis": [
+          "Filo del Infinito",
+          "Último Suspiro",
+          "Lanza de Shojin"
+        ]
+      },
+      "slammableItems": [
+        "Espadafuria de Guinsoo"
+      ],
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Olaf",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 5],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken"
+              ]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Taric",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 4],
+              "items": [
+                "Último Suspiro",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gnar",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 4],
+              "items": [
+                "Filo del Infinito",
+                "Último Suspiro",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Vayne",
+              "pos": [3, 5],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken",
+                "Verdugo de Gigantes"
+              ]
+            },
+            {
+              "name": "Twisted Fate",
+              "pos": [3, 6],
+              "items": [
+                "Sablepistola Hextech",
+                "Espadafuria de Guinsoo",
+                "Guantelete Deslumbrante"
+              ]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Yorick",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Zac",
+              "pos": [0, 4],
+              "items": [
+                "Apariencia Espiritual",
+                "Juramento del Protector",
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 1]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.19,
+        "top4": 56.9,
+        "win": 11.4,
+        "games": 74654
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura AD fuerte con Gnar y Colosos",
+        "Racha de victorias y muchos ítems"
+      ],
+      "avoidWhen": [
+        "Llegas débil a las Etapas 3 y 4: su techo es bajo"
+      ],
+      "augments": [
+        "Acero Dorado",
+        "Entrenamiento de Guardaespaldas",
+        "Ascensión",
+        "Fuego Concentrado",
+        "Implantes Cibernéticos",
+        "Espresso",
+        "Tesoros Enterrados III",
+        "Código de trucos"
+      ]
+    },
+    {
+      "id": "kayle-jazz-fast8",
+      "name": "Kayle y Smeech (Jazz)",
+      "archetype": "fast8",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Kayle",
+          "role": "carry",
+          "note": "Atrás, en la esquina",
+          "pos": [3, 6],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Guantelete Deslumbrante",
+            "Mangual del Guerrero"
+          ]
+        },
+        {
+          "name": "Yorick",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 5],
+          "items": [
+            "Apariencia Espiritual",
+            "Crownguard",
+            "Armadura Pétrea"
+          ]
+        },
+        {
+          "name": "Smeech",
+          "note": "Tercera fila. Titán, Sterak y Sanguinaria. Nivel 9 con 9 rasgos no únicos",
+          "pos": [2, 6],
+          "items": [
+            "Valor del Titán",
+            "Guantelete de Sterak",
+            "La Sanguinaria"
+          ]
+        },
+        {
+          "name": "Mel",
+          "note": "Atrás. Morellonomicón y Báculo del Vacío",
+          "pos": [3, 4],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío"
+          ]
+        },
+        {
+          "name": "Locke",
+          "note": "Frontal. Ítems sobrantes",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Bardo",
+          "note": "Atrás. Guarda los ítems de Kayle",
+          "pos": [3, 0]
+        },
+        {
+          "name": "Galio",
+          "note": "Frontal. Guarda los ítems de Yorick",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Swain",
+          "note": "Frontal",
+          "pos": [0, 1]
+        },
+        {
+          "name": "Olaf",
+          "note": "Frontal",
+          "pos": [0, 0]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Gnar",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Espadafuria. Si es parte de tu Pentakill, consérvalo hasta desbloquear a Kayle"
+        },
+        {
+          "name": "Annie",
+          "holdsFor": "tank",
+          "sellAt": "4-2",
+          "note": "Armadura Pétrea"
+        },
+        {
+          "name": "Karthus",
+          "sellAt": "4-2",
+          "note": "Apertura Pentakill: ayuda a desbloquear a Kayle"
+        },
+        {
+          "name": "Camille",
+          "sellAt": "4-2"
+        }
+      ],
+      "carry": {
+        "unit": "Kayle",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Guantelete Deslumbrante",
+          "Mangual del Guerrero"
+        ],
+        "substitutes": [
+          "Sombrero Mortífero de Rabadon",
+          "Báculo del Arcángel",
+          "Mejora roja"
+        ]
+      },
+      "tank": {
+        "unit": "Yorick",
+        "bis": [
+          "Apariencia Espiritual",
+          "Crownguard",
+          "Armadura Pétrea"
+        ],
+        "substitutes": [
+          "Armadura de Warmog",
+          "Vesta Espinosa",
+          "Garra de Dragón"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Fulminador",
+        "Emblema de HEARTSTEEL",
+        "Emblema de Atacante Veloz"
+      ],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura Pentakill o tu tablero más fuerte.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Agrega Jazz y equipa a Bardo: te ayuda a ganar XP.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Para Kayle: nivel 7+ y 4 campeones Pentakill o Atacante Veloz distintos. Rolea por tus carries en 8.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "En nivel 9 activa 9 rasgos no únicos para desbloquear a Smeech.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "0242a40d43f4194143f440042d447000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Smeech",
+        "bis": [
+          "Valor del Titán",
+          "Guantelete de Sterak",
+          "La Sanguinaria"
+        ]
+      },
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Karthus",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 4],
+              "items": [
+                "Armadura Pétrea"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            },
+            {
+              "name": "Olaf",
+              "pos": [1, 3]
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Galio",
+              "pos": [0, 4],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Camille",
+              "pos": [2, 5],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Bardo",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Guantelete Deslumbrante"
+              ]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 3]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Yorick",
+              "pos": [0, 5],
+              "items": [
+                "Apariencia Espiritual",
+                "Crownguard",
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Bardo",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Galio",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Locke",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Smeech",
+              "pos": [2, 6],
+              "items": [
+                "Valor del Titán",
+                "Guantelete de Sterak",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Mel",
+              "pos": [3, 4],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío"
+              ]
+            },
+            {
+              "name": "Kayle",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Guantelete Deslumbrante",
+                "Mangual del Guerrero"
+              ]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.3,
+        "top4": 55.1,
+        "win": 9.0,
+        "games": 214830
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura AP con racha de victorias",
+        "Muchos ítems, con Atacante Veloz o Pentakill al inicio"
+      ],
+      "augments": [
+        "Muerte por mil cortes",
+        "Guantes de la Suerte+",
+        "Banda de Ladrones II+",
+        "Fabricante de Varas II",
+        "Ascensión",
+        "Asesinato Doble Veloz",
+        "Esencia de Brilloescama",
+        "Cocina del Estratega"
+      ]
+    },
+    {
+      "id": "jax-guardaespaldas-reroll",
+      "name": "Jax y Seraphine (Guardaespaldas)",
+      "archetype": "reroll",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Jax",
+          "role": "carry",
+          "note": "Segunda fila, en un extremo",
+          "pos": [1, 0],
+          "items": [
+            "Lanza de Shojin",
+            "Valor del Titán",
+            "La Sanguinaria"
+          ]
+        },
+        {
+          "name": "Nasus",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 1],
+          "items": [
+            "Crownguard",
+            "Apariencia Espiritual",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Seraphine",
+          "note": "Atrás, en la esquina. Se desbloquea con 4 actualizaciones de tienda antes del carrusel de Etapa 2",
+          "pos": [3, 0],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío",
+            "Lanza de Shojin"
+          ]
+        },
+        {
+          "name": "Lillia",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Kennen",
+          "note": "Frontal",
+          "pos": [0, 5]
+        },
+        {
+          "name": "K'Sante",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Leona",
+          "note": "Tercera fila",
+          "pos": [2, 1]
+        },
+        {
+          "name": "Vi",
+          "note": "Frontal. Al subir de nivel, para 2 EDM",
+          "pos": [0, 3]
+        }
+      ],
+      "holders": [],
+      "carry": {
+        "unit": "Jax",
+        "bis": [
+          "Lanza de Shojin",
+          "Valor del Titán",
+          "La Sanguinaria"
+        ],
+        "substitutes": [
+          "Esfera del Amanecer",
+          "Maldición del Liche",
+          "Mitones"
+        ]
+      },
+      "tank": {
+        "unit": "Nasus",
+        "bis": [
+          "Crownguard",
+          "Apariencia Espiritual",
+          "Armadura de Warmog"
+        ],
+        "substitutes": [
+          "Armadura Pétrea"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Guardaespaldas"
+      ],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Actualiza la tienda 4 veces antes del carrusel para desbloquear a Seraphine. Prioriza los ítems de Jax.",
+          "levels": "Nivel 4 en 2-3."
+        },
+        "3": {
+          "action": "roll",
+          "economy": "Rolea en nivel 6 hasta estabilizar y luego solo el oro sobre 50: Jax primero.",
+          "levels": "Nivel 5 en 3-1 y nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Busca a 3 estrellas a Jax, Nasus, Seraphine y una entre Lillia o Kennen. Si no sale, prioriza 6 Guardaespaldas.",
+          "levels": "Nivel 7 en 4-7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con las de 3 estrellas listas, deja de rolear y sube por Leona y Vi.",
+          "levels": "Nivel 8 en 5-7 y nivel 9 en 6-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Seraphine",
+        "bis": [
+          "Morellonomicón",
+          "Báculo del Vacío",
+          "Lanza de Shojin"
+        ],
+        "substitutes": [
+          "Mejora Azul"
+        ]
+      },
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Jax",
+              "pos": [1, 0],
+              "items": [
+                "Valor del Titán",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Nasus",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Jax",
+              "pos": [1, 0],
+              "items": [
+                "Lanza de Shojin",
+                "Valor del Titán",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Nasus",
+              "pos": [0, 1],
+              "items": [
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Lillia",
+              "pos": [0, 2]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 5]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0],
+              "items": [
+                "Báculo del Vacío"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Jax",
+              "pos": [1, 0],
+              "items": [
+                "Lanza de Shojin",
+                "Valor del Titán",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Nasus",
+              "pos": [0, 1],
+              "items": [
+                "Crownguard",
+                "Apariencia Espiritual",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Lillia",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 5]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Leona",
+              "pos": [2, 1]
+            },
+            {
+              "name": "Vi",
+              "pos": [0, 3]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.34,
+        "top4": 52.6,
+        "win": 17.2,
+        "games": 259666
+      },
+      "levelPlan": {
+        "4": "2-3",
+        "5": "3-1",
+        "6": "3-2",
+        "7": "4-7",
+        "8": "5-7",
+        "9": "6-5"
+      },
+      "playWhen": [
+        "Buenos ítems para Jax o un aumento de economía",
+        "Emblema de Guardaespaldas",
+        "Joya Maldita o Pacto Eterno para Seraphine"
+      ],
+      "augments": [
+        "Forja Portátil",
+        "Forja Viviente",
+        "Forjado en la Fortaleza",
+        "Bolsa de Sorpresas Heroica",
+        "Ríndete ante el Pogo",
+        "Lecciones de Boxeo",
+        "Compás de 3/4",
+        "Cacerola"
+      ]
+    },
+    {
+      "id": "ahri-jazz-fast8",
+      "name": "Ahri y Yuumi (Jazz)",
+      "archetype": "fast8",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Ahri",
+          "role": "carry",
+          "note": "Atrás, en la esquina",
+          "pos": [3, 6],
+          "items": [
+            "Guantelete Deslumbrante",
+            "Lanza de Shojin",
+            "Sombrero Mortífero de Rabadon"
+          ]
+        },
+        {
+          "name": "Leona",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 5],
+          "items": [
+            "Armadura de Warmog",
+            "Armadura Pétrea",
+            "Espíritu Firme"
+          ]
+        },
+        {
+          "name": "Yuumi",
+          "note": "Atrás. Morellonomicón, Báculo del Vacío y Mejora Azul",
+          "pos": [3, 5],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío",
+            "Mejora Azul"
+          ]
+        },
+        {
+          "name": "Smeech",
+          "note": "Tercera fila. Titán, Sterak y Sanguinaria. Pide 9 rasgos no únicos",
+          "pos": [2, 6],
+          "items": [
+            "Guantelete de Sterak",
+            "Valor del Titán",
+            "La Sanguinaria"
+          ]
+        },
+        {
+          "name": "Garen",
+          "note": "Frontal. Tanque si te disputan a Leona",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Galio",
+          "note": "Frontal",
+          "pos": [0, 1]
+        },
+        {
+          "name": "K'Sante",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Illaoi",
+          "note": "Frontal",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Lucian",
+          "note": "Atrás",
+          "pos": [3, 3]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Karthus",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Guantelete, Shojin y Rabadon"
+        },
+        {
+          "name": "Ekko",
+          "holdsFor": "tank",
+          "sellAt": "4-2",
+          "note": "Warmog"
+        },
+        {
+          "name": "Annie",
+          "sellAt": "4-2"
+        },
+        {
+          "name": "Olaf",
+          "sellAt": "4-2"
+        },
+        {
+          "name": "Gnar",
+          "sellAt": "3-2"
+        }
+      ],
+      "carry": {
+        "unit": "Ahri",
+        "bis": [
+          "Guantelete Deslumbrante",
+          "Lanza de Shojin",
+          "Sombrero Mortífero de Rabadon"
+        ],
+        "substitutes": [
+          "Mejora Azul",
+          "Mangual del Guerrero",
+          "Diente de Nashor"
+        ]
+      },
+      "tank": {
+        "unit": "Leona",
+        "bis": [
+          "Armadura de Warmog",
+          "Armadura Pétrea",
+          "Espíritu Firme"
+        ],
+        "substitutes": [
+          "Apariencia Espiritual",
+          "Vesta Espinosa",
+          "Juramento del Protector",
+          "Crownguard"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Hitazos",
+        "Emblema de Fulminador",
+        "Emblema de Coreografía"
+      ],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Cualquier apertura AP fuerte. Prioriza los ítems de Ahri en el carrusel.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Juega tu tablero más fuerte.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Si te salen unidades clave de coste 4, úsalas ya. Rolea por tus carries en 8.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Activa 9 rasgos no únicos para desbloquear a Smeech.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "0242a3e9412441401400411405415000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Yuumi",
+        "bis": [
+          "Morellonomicón",
+          "Báculo del Vacío",
+          "Mejora Azul"
+        ]
+      },
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gnar",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 6],
+              "items": [
+                "Lanza de Shojin",
+                "Guantelete Deslumbrante"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gragas",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 4],
+              "items": [
+                "Armadura de Warmog"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            },
+            {
+              "name": "Viego",
+              "pos": [1, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 1],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin",
+                "Sombrero Mortífero de Rabadon"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Garen",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 5],
+              "items": [
+                "Armadura de Warmog",
+                "Armadura Pétrea",
+                "Espíritu Firme"
+              ]
+            },
+            {
+              "name": "Galio",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Smeech",
+              "pos": [2, 6],
+              "items": [
+                "Guantelete de Sterak",
+                "Valor del Titán",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Yuumi",
+              "pos": [3, 5],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Ahri",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Lucian",
+              "pos": [3, 3]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 2]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.49,
+        "top4": 49.7,
+        "win": 14.0,
+        "games": 298254
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Dos juegos de ítems AP",
+        "Te salen copias de Yuumi en vez de Mel"
+      ],
+      "augments": [
+        "Cañón de Cristal II",
+        "Fabricante de Varas II",
+        "Aprendiz de Hechicero",
+        "Enlace Cibernético",
+        "Núcleo Comercial",
+        "Sobrecarga de Varas",
+        "Llora Todo lo que Quieras",
+        "Mantén la Posición"
+      ]
+    },
+    {
+      "id": "vayne-graves-coloso-fast8",
+      "name": "Vayne y Graves (Coloso)",
+      "archetype": "fast8",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Vayne",
+          "role": "carry",
+          "note": "Atrás. Se desbloquea en nivel 7",
+          "pos": [3, 6],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Furia del Kraken",
+            "Último Suspiro"
+          ]
+        },
+        {
+          "name": "Graves",
+          "note": "Segunda fila",
+          "pos": [1, 3],
+          "items": [
+            "Mano de la Justicia",
+            "Guantelete de Sterak",
+            "Mangual del Guerrero"
+          ]
+        },
+        {
+          "name": "Zac",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea en nivel 7",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Juramento del Protector"
+          ]
+        },
+        {
+          "name": "Pyke",
+          "note": "Segunda fila. Ítems AD sobrantes. Se desbloquea en nivel 7",
+          "pos": [1, 2]
+        },
+        {
+          "name": "Twisted Fate",
+          "note": "Atrás. Junto a Vayne",
+          "pos": [3, 5]
+        },
+        {
+          "name": "Yorick",
+          "note": "Tercera fila. Segundo tanque, del lado del carry rival",
+          "pos": [2, 4]
+        },
+        {
+          "name": "Gnar",
+          "note": "Atrás",
+          "pos": [3, 0]
+        },
+        {
+          "name": "Olaf",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Taric",
+          "note": "Frontal",
+          "pos": [0, 4]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Karthus",
+          "sellAt": "3-2",
+          "note": "Atrás"
+        },
+        {
+          "name": "Braum",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Draven",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Vayne",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Furia del Kraken",
+          "Último Suspiro"
+        ],
+        "substitutes": [
+          "Verdugo de Gigantes",
+          "Filo de la Muerte",
+          "Filo del Infinito"
+        ]
+      },
+      "tank": {
+        "unit": "Zac",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Juramento del Protector"
+        ],
+        "substitutes": [
+          "Armadura de Warmog"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura AD fuerte, ideal con Gnar y Colosos. Arma ítems AD y de tanque para ganar en racha.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Guarda más Colosos. Si vas adelante, sube antes a nivel 7 para desbloquear a Vayne.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea por Vayne a 2 estrellas, Graves y tu tanque. Con 85 de oro al terminar un combate en nivel 7 desbloqueas a Pyke.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con tus portadores de ítems mejorados, sube a 9.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Graves",
+        "bis": [
+          "Mano de la Justicia",
+          "Guantelete de Sterak",
+          "Mangual del Guerrero"
+        ],
+        "substitutes": [
+          "Filo de la Muerte",
+          "Filo de la Noche",
+          "Verdugo de Gigantes"
+        ]
+      },
+      "slammableItems": [
+        "Espadafuria de Guinsoo"
+      ],
+      "damageProfile": "ad",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Olaf",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Taric",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken"
+              ]
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 5],
+              "temporary": true,
+              "sellAt": "3-2"
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Olaf",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Taric",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken"
+              ]
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 5],
+              "items": [
+                "Último Suspiro"
+              ],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Yorick",
+              "pos": [1, 3]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Vayne",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Furia del Kraken",
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "Graves",
+              "pos": [1, 3],
+              "items": [
+                "Mano de la Justicia",
+                "Guantelete de Sterak",
+                "Mangual del Guerrero"
+              ]
+            },
+            {
+              "name": "Zac",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Juramento del Protector"
+              ]
+            },
+            {
+              "name": "Pyke",
+              "pos": [1, 2]
+            },
+            {
+              "name": "Twisted Fate",
+              "pos": [3, 5]
+            },
+            {
+              "name": "Yorick",
+              "pos": [2, 4]
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Taric",
+              "pos": [0, 4]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.51,
+        "top4": 51.1,
+        "win": 8.8,
+        "games": 218352
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura AD con Gnar y Colosos",
+        "Ítems AD variados: acepta casi todos"
+      ],
+      "avoidWhen": [
+        "Llegas débil a las Etapas 3 y 4: su techo es bajo"
+      ],
+      "augments": [
+        "Acero Dorado",
+        "Entrenamiento de Guardaespaldas",
+        "Ascensión",
+        "Fuego Concentrado",
+        "Implantes Cibernéticos",
+        "Espresso",
+        "Tesoros Enterrados III",
+        "Código de trucos"
+      ]
+    },
+    {
+      "id": "aurora-locke-arcanista-fast8",
+      "name": "Aurora y Locke (Arcanista)",
+      "archetype": "fast8",
+      "tier": "A",
+      "units": [
+        {
+          "name": "Aurora",
+          "role": "carry",
+          "note": "Atrás. Alinéala con el carry rival",
+          "pos": [3, 0],
+          "items": [
+            "Guantelete Deslumbrante",
+            "Lanza de Shojin",
+            "Mangual del Guerrero"
+          ]
+        },
+        {
+          "name": "Alistar",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea en nivel 7",
+          "pos": [0, 3],
+          "items": [
+            "Juramento del Protector",
+            "Armadura Pétrea",
+            "Apariencia Espiritual"
+          ]
+        },
+        {
+          "name": "Locke",
+          "note": "Tercera fila",
+          "pos": [2, 0],
+          "items": [
+            "Mano de la Justicia",
+            "Filo de la Noche",
+            "Guantelete Deslumbrante"
+          ]
+        },
+        {
+          "name": "Mel",
+          "note": "Atrás",
+          "pos": [3, 2],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío"
+          ]
+        },
+        {
+          "name": "Pyke",
+          "note": "Segunda fila. Remata a los que Aurora deja heridos. Se desbloquea en nivel 7",
+          "pos": [1, 0]
+        },
+        {
+          "name": "Galio",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Swain",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Bardo",
+          "note": "Atrás",
+          "pos": [3, 4]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Taric",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Renekton",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Annie",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Zoe",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Aurora",
+        "bis": [
+          "Guantelete Deslumbrante",
+          "Lanza de Shojin",
+          "Mangual del Guerrero"
+        ],
+        "substitutes": [
+          "Sombrero Mortífero de Rabadon"
+        ]
+      },
+      "tank": {
+        "unit": "Alistar",
+        "bis": [
+          "Juramento del Protector",
+          "Armadura Pétrea",
+          "Apariencia Espiritual"
+        ],
+        "substitutes": [
+          "Armadura de Warmog"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Juega cualquier apertura mejorada que use ítems AP: las fichas baratas no quedan en el tablero final.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Ahorra para desbloquear a Pyke. Pon una Cota de Malla en un hechicero o tirador para desbloquear a Alistar en nivel 7.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Desbloquea a Pyke antes de gastar en subir a 8. Después rolea por Aurora, Locke y un tanque a 2 estrellas.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Una vez estable, sube a 9 por fichas de coste 5.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Locke",
+        "bis": [
+          "Mano de la Justicia",
+          "Filo de la Noche",
+          "Guantelete Deslumbrante"
+        ],
+        "substitutes": []
+      },
+      "damageProfile": "ap",
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Taric",
+              "pos": [0, 3],
+              "items": [
+                "Juramento del Protector"
+              ],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Renekton",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Zoe",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Galio",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 3],
+              "items": [
+                "Juramento del Protector"
+              ]
+            },
+            {
+              "name": "Taric",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Bardo",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Mel",
+              "pos": [3, 2],
+              "items": [
+                "Morellonomicón"
+              ]
+            },
+            {
+              "name": "Zoe",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Aurora",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin",
+                "Mangual del Guerrero"
+              ]
+            },
+            {
+              "name": "Alistar",
+              "pos": [0, 3],
+              "items": [
+                "Juramento del Protector",
+                "Armadura Pétrea",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Locke",
+              "pos": [2, 0],
+              "items": [
+                "Mano de la Justicia",
+                "Filo de la Noche",
+                "Guantelete Deslumbrante"
+              ]
+            },
+            {
+              "name": "Mel",
+              "pos": [3, 2],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío"
+              ]
+            },
+            {
+              "name": "Pyke",
+              "pos": [1, 0]
+            },
+            {
+              "name": "Galio",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Bardo",
+              "pos": [3, 4]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.62,
+        "top4": 49.5,
+        "win": 10.0,
+        "games": 113400
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Componentes AP y un aumento de economía",
+        "Te ofrecen Protección Prometida para Alistar"
+      ],
+      "augments": [
+        "Protección Prometida",
+        "Enlace Cibernético",
+        "Cañón de Cristal",
+        "Cañón de Cristal II",
+        "Tesoros Enterrados III",
+        "Núcleo Comercial",
+        "Sobrecarga de Varas",
+        "Objetos de Pandora II+"
+      ]
+    },
+    {
+      "id": "ashe-lulu-reroll",
+      "name": "Ashe y Lulu (Coloso)",
+      "archetype": "reroll",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Lulu",
+          "role": "carry",
+          "note": "Atrás, junto a Ashe. Se desbloquea con Hyperpop activo: 10 lanzamientos",
+          "pos": [3, 1],
+          "items": [
+            "Lanza de Shojin",
+            "Mejora Azul",
+            "Báculo del Arcángel"
+          ]
+        },
+        {
+          "name": "Annie",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Crownguard",
+            "Valor del Titán"
+          ]
+        },
+        {
+          "name": "Ashe",
+          "note": "Atrás, en la esquina. Se desbloquea con 2 ítems en una ficha de Pop Playero",
+          "pos": [3, 0],
+          "items": [
+            "Último Suspiro",
+            "Filo del Infinito",
+            "Filo de la Muerte"
+          ]
+        },
+        {
+          "name": "Zac",
+          "note": "Tercera fila. Se desbloquea en nivel 7",
+          "pos": [2, 3]
+        },
+        {
+          "name": "Taric",
+          "note": "Segunda fila",
+          "pos": [1, 1]
+        },
+        {
+          "name": "Yorick",
+          "note": "Segunda fila",
+          "pos": [1, 3]
+        },
+        {
+          "name": "Ziggs",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Syndra",
+          "note": "Atrás. Puedes cambiarla por Garen o Nidalee",
+          "pos": [3, 6]
+        }
+      ],
+      "holders": [],
+      "carry": {
+        "unit": "Lulu",
+        "bis": [
+          "Lanza de Shojin",
+          "Mejora Azul",
+          "Báculo del Arcángel"
+        ],
+        "substitutes": [
+          "Sombrero Mortífero de Rabadon"
+        ]
+      },
+      "tank": {
+        "unit": "Annie",
+        "bis": [
+          "Armadura Pétrea",
+          "Crownguard",
+          "Valor del Titán"
+        ],
+        "substitutes": [
+          "Apariencia Espiritual"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Desbloquea a Ashe en la Etapa 1. Prioriza ítems de tanque y de Lulu.",
+          "levels": "Nivel 4 en 2-3 y nivel 5 en 2-7."
+        },
+        "3": {
+          "action": "roll",
+          "economy": "Rolea por Lulu, Ashe y Annie a 2 estrellas. Después vuelve a 50 y rolea solo lo que sobra.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Termina las 3 estrellas y toma un aumento de ítems. No desbloquees a Zac hasta poder jugarlo.",
+          "levels": "Nivel 7 al terminar tus 3 estrellas."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Suma a Zac y Yorick para 4 Colosos.",
+          "levels": "Nivel 8 en Etapa 5 y nivel 9 en Etapa 6."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Ashe",
+        "bis": [
+          "Último Suspiro",
+          "Filo del Infinito",
+          "Filo de la Muerte"
+        ]
+      },
+      "damageProfile": "mixto",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard"
+              ]
+            },
+            {
+              "name": "Ashe",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Lulu",
+              "pos": [3, 1],
+              "items": [
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Ziggs",
+              "pos": [3, 4]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard"
+              ]
+            },
+            {
+              "name": "Taric",
+              "pos": [1, 1]
+            },
+            {
+              "name": "Ashe",
+              "pos": [3, 0],
+              "items": [
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "Lulu",
+              "pos": [3, 1],
+              "items": [
+                "Lanza de Shojin",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Ziggs",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Syndra",
+              "pos": [3, 6]
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Lulu",
+              "pos": [3, 1],
+              "items": [
+                "Lanza de Shojin",
+                "Mejora Azul",
+                "Báculo del Arcángel"
+              ]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard",
+                "Valor del Titán"
+              ]
+            },
+            {
+              "name": "Ashe",
+              "pos": [3, 0],
+              "items": [
+                "Último Suspiro",
+                "Filo del Infinito",
+                "Filo de la Muerte"
+              ]
+            },
+            {
+              "name": "Zac",
+              "pos": [2, 3]
+            },
+            {
+              "name": "Taric",
+              "pos": [1, 1]
+            },
+            {
+              "name": "Yorick",
+              "pos": [1, 3]
+            },
+            {
+              "name": "Ziggs",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Syndra",
+              "pos": [3, 6]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.17,
+        "top4": 58.0,
+        "win": 9.2,
+        "games": 128785
+      },
+      "levelPlan": {
+        "4": "2-3",
+        "5": "2-7",
+        "6": "3-2",
+        "7": "Etapa 4",
+        "8": "Etapa 5",
+        "9": "Etapa 6"
+      },
+      "playWhen": [
+        "Ziggs a 2 estrellas temprano",
+        "Cota de Malla o Lágrima al empezar",
+        "Muchos ítems: quiere llenar a tres fichas"
+      ],
+      "augments": [
+        "Muerte por mil cortes",
+        "Todo lo que brilla",
+        "Sector de Intercambio",
+        "Enlace Cibernético",
+        "Boleto Prismático",
+        "Solo Pétreo",
+        "Ábrete Camino",
+        "Corriente de Lágrimas"
+      ]
+    },
+    {
+      "id": "jhin-sinfonia-fast8",
+      "name": "Jhin y Thresh (Sinfonía y Jazz)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Jhin",
+          "role": "carry",
+          "note": "Atrás, en la esquina",
+          "pos": [3, 0],
+          "items": [
+            "Filo del Infinito",
+            "Último Suspiro",
+            "Filo de la Muerte"
+          ]
+        },
+        {
+          "name": "Thresh",
+          "role": "tank",
+          "note": "Única ficha en las dos primeras filas: así se desbloquea Vladimir. Se desbloquea con 275 s de Cautivado",
+          "pos": [0, 4],
+          "items": [
+            "Armadura Pétrea",
+            "Crownguard",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Vladimir",
+          "note": "Tercera fila. Se desbloquea en nivel 8",
+          "pos": [2, 2],
+          "items": [
+            "Lanza de Shojin"
+          ]
+        },
+        {
+          "name": "Mel",
+          "note": "Atrás",
+          "pos": [3, 2],
+          "items": [
+            "Morellonomicón",
+            "Mejora Azul"
+          ]
+        },
+        {
+          "name": "K'Sante",
+          "note": "Tercera fila",
+          "pos": [2, 0]
+        },
+        {
+          "name": "Nasus",
+          "note": "Tercera fila",
+          "pos": [2, 1]
+        },
+        {
+          "name": "Galio",
+          "note": "Tercera fila",
+          "pos": [2, 6]
+        },
+        {
+          "name": "Lucian",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Smeech",
+          "note": "Tercera fila. Se desbloquea en nivel 9. Ítems sobrantes",
+          "pos": [2, 4]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Samira",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Atrás. Se desbloquea con 2 ítems en una ficha de Sinfonía"
+        },
+        {
+          "name": "Renata Glasc",
+          "sellAt": "4-2",
+          "note": "Atrás. Con un ítem de maná acelera el desbloqueo de Thresh"
+        },
+        {
+          "name": "Lillia",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        }
+      ],
+      "carry": {
+        "unit": "Jhin",
+        "bis": [
+          "Filo del Infinito",
+          "Último Suspiro",
+          "Filo de la Muerte"
+        ],
+        "substitutes": [
+          "Verdugo de Gigantes",
+          "Mangual del Guerrero"
+        ]
+      },
+      "tank": {
+        "unit": "Thresh",
+        "bis": [
+          "Armadura Pétrea",
+          "Crownguard",
+          "Armadura de Warmog"
+        ],
+        "substitutes": [
+          "Apariencia Espiritual"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Sinfonía"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Activa Sinfonía lo antes posible, ideal con Renata Glasc y Nasus.",
+          "levels": "Nivel 4 en 2-1 y nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma frente para alargar los combates y junta oro. Apunta a desbloquear a Thresh a mitad de etapa.",
+          "levels": "Nivel 6 en 3-1 y nivel 7 en 3-5."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Llega con Thresh desbloqueado y rolea por Jhin y Thresh a 2 estrellas, y Mel.",
+          "levels": "Nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Sube a 9 por Smeech o fichas de coste 5.",
+          "levels": "Nivel 9 en 5-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "damageProfile": "mixto",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Nasus",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Lillia",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Samira",
+              "pos": [3, 0],
+              "items": [
+                "Filo del Infinito",
+                "Último Suspiro"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            },
+            {
+              "name": "Renata Glasc",
+              "pos": [3, 2],
+              "items": [
+                "Mejora Azul"
+              ],
+              "temporary": true,
+              "sellAt": "4-2"
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Jhin",
+              "pos": [3, 0],
+              "items": [
+                "Filo del Infinito",
+                "Último Suspiro",
+                "Filo de la Muerte"
+              ]
+            },
+            {
+              "name": "Thresh",
+              "pos": [0, 4],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Vladimir",
+              "pos": [2, 2],
+              "items": [
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Mel",
+              "pos": [3, 2],
+              "items": [
+                "Morellonomicón",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [2, 0]
+            },
+            {
+              "name": "Nasus",
+              "pos": [2, 1]
+            },
+            {
+              "name": "Galio",
+              "pos": [2, 6]
+            },
+            {
+              "name": "Lucian",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Smeech",
+              "pos": [2, 4]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.31,
+        "top4": 53.4,
+        "win": 14.4,
+        "games": 312062
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-1",
+        "7": "3-5",
+        "8": "4-2",
+        "9": "5-2"
+      },
+      "playWhen": [
+        "Sinfonía activa temprano, con Renata Glasc y Nasus",
+        "Al menos un aumento de ítems"
+      ],
+      "avoidWhen": [
+        "No vas a llegar a 4-2 con Thresh desbloqueado"
+      ],
+      "augments": [
+        "Entrenamiento de Guardaespaldas",
+        "Espada Desmedida",
+        "Fabricante de Espadas II",
+        "Diadema de Sinfonía",
+        "Inmortalizado en el teatro",
+        "Rerroleo Épico",
+        "Espadas Más Letales",
+        "Fuego Concentrado"
+      ]
+    },
+    {
+      "id": "jinx-jazz-fast8",
+      "name": "Jinx y Yuumi (Jazz)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Jinx",
+          "role": "carry",
+          "note": "Atrás, en la esquina. Se desbloquea en nivel 7",
+          "pos": [3, 0],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Filo del Infinito",
+            "Último Suspiro"
+          ]
+        },
+        {
+          "name": "Shyvana",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 1],
+          "items": [
+            "Armadura Pétrea",
+            "Crownguard",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Yuumi",
+          "note": "Atrás",
+          "pos": [3, 2],
+          "items": [
+            "Mejora Azul",
+            "Guantelete Deslumbrante",
+            "Sombrero Mortífero de Rabadon"
+          ]
+        },
+        {
+          "name": "Mel",
+          "note": "Atrás",
+          "pos": [3, 4],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío"
+          ]
+        },
+        {
+          "name": "Smeech",
+          "note": "Segunda fila, en un extremo. Se desbloquea en nivel 9",
+          "pos": [1, 0],
+          "items": [
+            "La Sanguinaria",
+            "Guantelete de Sterak",
+            "Valor del Titán"
+          ]
+        },
+        {
+          "name": "Annie",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Galio",
+          "note": "Frontal",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Braum",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Lucian",
+          "note": "Atrás",
+          "pos": [3, 6]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Zoe",
+          "sellAt": "4-2",
+          "note": "Atrás. Guarda los ítems AP de Yuumi"
+        },
+        {
+          "name": "Taric",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Renekton",
+          "sellAt": "4-2",
+          "note": "Frontal"
+        }
+      ],
+      "carry": {
+        "unit": "Jinx",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Filo del Infinito",
+          "Último Suspiro"
+        ],
+        "substitutes": [
+          "Filo de la Muerte",
+          "Verdugo de Gigantes",
+          "Furia del Kraken"
+        ]
+      },
+      "tank": {
+        "unit": "Shyvana",
+        "bis": [
+          "Armadura Pétrea",
+          "Crownguard",
+          "Armadura de Warmog"
+        ],
+        "substitutes": [
+          "Juramento del Protector",
+          "Apariencia Espiritual"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Busca una apertura AP mejorada y racha de victorias. Zoe puede guardar ítems.",
+          "levels": "Nivel 4 en 2-1 y nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma Arcanistas y frente. Termina los ítems de Mel y del tanque.",
+          "levels": "Nivel 6 en 3-1 y nivel 7 en 3-5."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea por Jinx a 2 estrellas y frente mejorado. Mejora a Yuumi o a Mel, la que salga primero.",
+          "levels": "Nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Una vez estable, sube a 9 por Smeech.",
+          "levels": "Nivel 9 en 5-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Yuumi",
+        "bis": [
+          "Mejora Azul",
+          "Guantelete Deslumbrante",
+          "Sombrero Mortífero de Rabadon"
+        ]
+      },
+      "damageProfile": "mixto",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Taric",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Renekton",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Zoe",
+              "pos": [3, 1],
+              "items": [
+                "Mejora Azul",
+                "Guantelete Deslumbrante"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "Yuumi"
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Jinx",
+              "pos": [3, 0],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito",
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "Shyvana",
+              "pos": [0, 1],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Yuumi",
+              "pos": [3, 2],
+              "items": [
+                "Mejora Azul",
+                "Guantelete Deslumbrante",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            },
+            {
+              "name": "Mel",
+              "pos": [3, 4],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío"
+              ]
+            },
+            {
+              "name": "Smeech",
+              "pos": [1, 0],
+              "items": [
+                "La Sanguinaria",
+                "Guantelete de Sterak",
+                "Valor del Titán"
+              ]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Galio",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Lucian",
+              "pos": [3, 6]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.34,
+        "top4": 53.8,
+        "win": 10.0,
+        "games": 149268
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-1",
+        "7": "3-5",
+        "8": "4-2",
+        "9": "5-2"
+      },
+      "playWhen": [
+        "Apertura AP mejorada y racha de victorias",
+        "Muchos ítems y un buen aumento de combate"
+      ],
+      "augments": [
+        "Entrenamiento de Guardaespaldas",
+        "Mente Saturada",
+        "Estudio Paciente",
+        "Todo lo que brilla",
+        "Cola Dúo",
+        "Tesoros Enterrados III",
+        "Rerroleo Épico",
+        "Núcleo Comercial"
+      ]
+    },
+    {
+      "id": "viego-briar-fulminador-reroll",
+      "name": "Viego y Briar (Fulminador)",
+      "archetype": "reroll",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Viego",
+          "role": "carry",
+          "note": "Segunda fila",
+          "pos": [1, 4],
+          "items": [
+            "Filo del Infinito",
+            "Mano de la Justicia",
+            "Filo de la Noche"
+          ]
+        },
+        {
+          "name": "Briar",
+          "note": "Segunda fila",
+          "pos": [1, 1],
+          "items": [
+            "Valor del Titán",
+            "Guantelete de Sterak",
+            "La Sanguinaria"
+          ]
+        },
+        {
+          "name": "Amumu",
+          "role": "tank",
+          "note": "Frontal. Sin aliados al lado, para su bono de armaduras",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Crownguard"
+          ]
+        },
+        {
+          "name": "Yasuo",
+          "note": "Segunda fila. Ítems sobrantes. Se desbloquea en nivel 7",
+          "pos": [1, 6]
+        },
+        {
+          "name": "Yone",
+          "note": "Segunda fila",
+          "pos": [1, 0]
+        },
+        {
+          "name": "Camille",
+          "note": "Tercera fila",
+          "pos": [2, 0]
+        },
+        {
+          "name": "Kayn",
+          "note": "Tercera fila",
+          "pos": [2, 6]
+        },
+        {
+          "name": "Garen",
+          "note": "Frontal",
+          "pos": [0, 6]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Sett",
+          "sellAt": "3-7",
+          "note": "Frontal"
+        },
+        {
+          "name": "Elise",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        }
+      ],
+      "carry": {
+        "unit": "Viego",
+        "bis": [
+          "Filo del Infinito",
+          "Mano de la Justicia",
+          "Filo de la Noche"
+        ],
+        "substitutes": [
+          "Carapescado",
+          "Coleccionista de Oro",
+          "Esfera del Amanecer"
+        ]
+      },
+      "tank": {
+        "unit": "Amumu",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Crownguard"
+        ],
+        "substitutes": [
+          "Armadura de Warmog",
+          "Capa de Fuego Solar"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Fulminador"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Busca una apertura con Viego que gane en racha: su habilidad acumula daño. Prioriza Espadones.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma Fulminadores y frente. Completa a Viego o a Briar, luego un tanque y al final el otro carry.",
+          "levels": "Nivel 6 en 3-2 y nivel 7 en 3-7."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Con Viego, Briar y Amumu a 2 estrellas, junta 50 y rolea solo lo que sobra para las 3 estrellas.",
+          "levels": "Quédate en nivel 7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con tus 3 estrellas listas, sube por fichas de coste 4 y 5.",
+          "levels": "Nivel 8 en 5-5 y nivel 9 en 6-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Briar",
+        "bis": [
+          "Valor del Titán",
+          "Guantelete de Sterak",
+          "La Sanguinaria"
+        ],
+        "substitutes": [
+          "Filo de la Muerte"
+        ]
+      },
+      "damageProfile": "ad",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Sett",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Viego",
+              "pos": [1, 4],
+              "items": [
+                "Filo del Infinito"
+              ]
+            },
+            {
+              "name": "Kayn",
+              "pos": [1, 2]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Sett",
+              "pos": [0, 6],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Viego",
+              "pos": [1, 4],
+              "items": [
+                "Filo del Infinito",
+                "Mano de la Justicia"
+              ]
+            },
+            {
+              "name": "Briar",
+              "pos": [1, 1],
+              "items": [
+                "Valor del Titán"
+              ]
+            },
+            {
+              "name": "Camille",
+              "pos": [2, 0]
+            },
+            {
+              "name": "Kayn",
+              "pos": [2, 6]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Viego",
+              "pos": [1, 4],
+              "items": [
+                "Filo del Infinito",
+                "Mano de la Justicia",
+                "Filo de la Noche"
+              ]
+            },
+            {
+              "name": "Briar",
+              "pos": [1, 1],
+              "items": [
+                "Valor del Titán",
+                "Guantelete de Sterak",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Crownguard"
+              ]
+            },
+            {
+              "name": "Yasuo",
+              "pos": [1, 6]
+            },
+            {
+              "name": "Yone",
+              "pos": [1, 0]
+            },
+            {
+              "name": "Camille",
+              "pos": [2, 0]
+            },
+            {
+              "name": "Kayn",
+              "pos": [2, 6]
+            },
+            {
+              "name": "Garen",
+              "pos": [0, 6]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.36,
+        "top4": 52.5,
+        "win": 11.3,
+        "games": 72311
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "3-7",
+        "8": "5-5",
+        "9": "6-2"
+      },
+      "playWhen": [
+        "Viego temprano y componentes AD",
+        "Tienes artefactos: Viego usa bien varios"
+      ],
+      "augments": [
+        "Fuego Concentrado",
+        "Bolsa de Sorpresas Heroica",
+        "Abrazo Grupal II",
+        "Protección del Infinito",
+        "Volver al Ruedo",
+        "Fabricante de Espadas II",
+        "Espada Desmedida",
+        "Implantes Cibernéticos"
+      ]
+    },
+    {
+      "id": "malzahar-prodigio-reroll",
+      "name": "Malzahar y Amumu (Prodigio)",
+      "archetype": "reroll",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Malzahar",
+          "role": "carry",
+          "note": "Atrás",
+          "pos": [3, 0],
+          "items": [
+            "Guantelete Deslumbrante",
+            "Mangual del Guerrero",
+            "Sombrero Mortífero de Rabadon"
+          ]
+        },
+        {
+          "name": "Amumu",
+          "role": "tank",
+          "note": "Frontal. Sin aliados al lado, para su bono de armaduras",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Crownguard"
+          ]
+        },
+        {
+          "name": "Ekko",
+          "note": "Frontal",
+          "pos": [0, 6],
+          "items": [
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Braum",
+          "note": "Frontal",
+          "pos": [0, 0]
+        },
+        {
+          "name": "Alune",
+          "note": "Atrás. Se desbloquea en nivel 7",
+          "pos": [3, 2],
+          "items": [
+            "Morellonomicón"
+          ]
+        },
+        {
+          "name": "Lux",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Neeko",
+          "note": "Tercera fila",
+          "pos": [2, 5]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Kennen",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Lillia",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        }
+      ],
+      "carry": {
+        "unit": "Malzahar",
+        "bis": [
+          "Guantelete Deslumbrante",
+          "Mangual del Guerrero",
+          "Sombrero Mortífero de Rabadon"
+        ],
+        "substitutes": [
+          "Pacto Eterno"
+        ]
+      },
+      "tank": {
+        "unit": "Amumu",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Crownguard"
+        ],
+        "substitutes": [
+          "Armadura de Warmog"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Busca una apertura con Malzahar que gane en racha, para que acumule. Pide Varas en aumentos y carruseles.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma Prodigios y frente. Termina los ítems de Malzahar. Si te sobra oro, sube antes a 7 en 3-5.",
+          "levels": "Nivel 6 en 3-2 y nivel 7 en 3-7."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Con Malzahar y tu tanque a 2 estrellas en 4-1, junta 50 y rolea lo que sobra. En nivel 7, con 4 Heartsteel o Prodigio distintos, desbloqueas a Alune.",
+          "levels": "Quédate en nivel 7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con Malzahar a 3 estrellas, sube de nivel. Si puedes, desbloquea al Barón Nashor: ocupa 2 lugares.",
+          "levels": "Nivel 8 en 5-5 y nivel 9 en 6-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "damageProfile": "ap",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Neeko",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Lillia",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Malzahar",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 6]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Neeko",
+              "pos": [2, 5]
+            },
+            {
+              "name": "Malzahar",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Mangual del Guerrero",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            },
+            {
+              "name": "Lux",
+              "pos": [3, 4]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Malzahar",
+              "pos": [3, 0],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Mangual del Guerrero",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            },
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Crownguard"
+              ]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 6],
+              "items": [
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Braum",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Alune",
+              "pos": [3, 2],
+              "items": [
+                "Morellonomicón"
+              ]
+            },
+            {
+              "name": "Lux",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Neeko",
+              "pos": [2, 5]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.38,
+        "top4": 51.9,
+        "win": 12.7,
+        "games": 95130
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "3-7",
+        "8": "5-5",
+        "9": "6-2"
+      },
+      "playWhen": [
+        "Malzahar o Prodigios al empezar",
+        "Varios componentes AP, sobre todo Varas"
+      ],
+      "augments": [
+        "Fabricante de Varas",
+        "Fabricante de Varas II",
+        "Cacerola",
+        "Sombreros Más Letales",
+        "Sobrecarga de Varas",
+        "Cáliz de Poder",
+        "Solo Pétreo",
+        "Bolsa de Sorpresas Heroica ++"
+      ]
+    },
+    {
+      "id": "jinx-gwen-ionic-fast8",
+      "name": "Jinx y Gwen (Ionic Spark)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Jinx",
+          "role": "carry",
+          "note": "Atrás. Se desbloquea en nivel 7",
+          "pos": [3, 6],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Filo del Infinito",
+            "Último Suspiro"
+          ]
+        },
+        {
+          "name": "Shyvana",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Gwen",
+          "note": "Segunda fila. Se desbloquea con una condición",
+          "pos": [1, 1],
+          "items": [
+            "Guantelete Deslumbrante",
+            "Mano de la Justicia",
+            "Morellonomicón"
+          ]
+        },
+        {
+          "name": "Aurora",
+          "note": "Atrás. Guarda los ítems de Gwen",
+          "pos": [3, 0]
+        },
+        {
+          "name": "Miss Fortune",
+          "note": "Atrás. Ítems AD sobrantes",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Tibbers",
+          "note": "Frontal. Se desbloquea con una condición",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Annie",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Elise",
+          "note": "Frontal",
+          "pos": [0, 5]
+        },
+        {
+          "name": "Leona",
+          "note": "Frontal",
+          "pos": [0, 1]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Sett",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Yunara",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Jinx",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Filo del Infinito",
+          "Último Suspiro"
+        ],
+        "substitutes": []
+      },
+      "tank": {
+        "unit": "Shyvana",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Armadura de Warmog"
+        ],
+        "substitutes": []
+      },
+      "emblems_priority": [
+        "Emblema de Ionic Spark"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Abre con Ionic Spark mejorado y pon en Yunara los ítems de Jinx.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Annie a 2 estrellas con un ítem desbloquea a Tibbers. Si vas muy adelante, sube antes a 7 para desbloquear a Jinx.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea por Jinx y Shyvana a 2 estrellas. Aurora guarda los ítems de Gwen hasta desbloquearla.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "En nivel 9 baja a 5 Ionic Spark y suma fichas de coste 5.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Gwen",
+        "bis": [
+          "Guantelete Deslumbrante",
+          "Mano de la Justicia",
+          "Morellonomicón"
+        ],
+        "substitutes": [
+          "Filo de la Noche"
+        ]
+      },
+      "slammableItems": [
+        "Espadafuria de Guinsoo"
+      ],
+      "damageProfile": "mixto",
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Sett",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 4],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Yunara",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Annie",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Tibbers",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 1]
+            },
+            {
+              "name": "Yunara",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            },
+            {
+              "name": "Aurora",
+              "pos": [3, 0],
+              "items": [
+                "Morellonomicón"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Jinx",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito",
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "Shyvana",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Gwen",
+              "pos": [1, 1],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Mano de la Justicia",
+                "Morellonomicón"
+              ]
+            },
+            {
+              "name": "Aurora",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Miss Fortune",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Tibbers",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 5]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 1]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.4,
+        "top4": 50.9,
+        "win": 12.8,
+        "games": 226378
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura Ionic Spark mejorada",
+        "Espadafuria temprano y un aumento de economía"
+      ],
+      "augments": [
+        "Ilumina el cielo",
+        "Verticalidad II",
+        "Todo lo que brilla",
+        "Tesoros Enterrados III",
+        "Raíces Propagadoras+",
+        "Espíritu de Redención",
+        "Nuestros corazones alineados",
+        "Corona de Ionic Spark"
+      ]
+    },
+    {
+      "id": "taliyah-graves-playero-fast8",
+      "name": "Taliyah y Graves (Pop Playero)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Taliyah",
+          "role": "carry",
+          "note": "Atrás. Se desbloquea con una condición",
+          "pos": [3, 6],
+          "items": [
+            "Guantelete Deslumbrante",
+            "Lanza de Shojin",
+            "Sombrero Mortífero de Rabadon"
+          ]
+        },
+        {
+          "name": "Graves",
+          "note": "Segunda fila",
+          "pos": [1, 4],
+          "items": [
+            "Guantelete de Sterak",
+            "Mano de la Justicia",
+            "La Sanguinaria"
+          ]
+        },
+        {
+          "name": "Zac",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea en nivel 7",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Armadura de Warmog",
+            "Apariencia Espiritual"
+          ]
+        },
+        {
+          "name": "Yuumi",
+          "note": "Atrás",
+          "pos": [3, 4],
+          "items": [
+            "Morellonomicón",
+            "Báculo del Vacío"
+          ]
+        },
+        {
+          "name": "Pyke",
+          "note": "Segunda fila. Ítems AD sobrantes. Se desbloquea en nivel 7",
+          "pos": [1, 2]
+        },
+        {
+          "name": "Syndra",
+          "note": "Atrás. Guarda los ítems de Taliyah",
+          "pos": [3, 2]
+        },
+        {
+          "name": "Renekton",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Illaoi",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Taric",
+          "note": "Frontal",
+          "pos": [0, 5]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Annie",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Zoe",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Taliyah",
+        "bis": [
+          "Guantelete Deslumbrante",
+          "Lanza de Shojin",
+          "Sombrero Mortífero de Rabadon"
+        ],
+        "substitutes": []
+      },
+      "tank": {
+        "unit": "Zac",
+        "bis": [
+          "Armadura Pétrea",
+          "Armadura de Warmog",
+          "Apariencia Espiritual"
+        ],
+        "substitutes": [
+          "Crownguard"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Pop Playero"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Juega a Taric, Zoe y Renekton para 3 Pop Playero, con los ítems AP en Zoe y los de tanque en Taric.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma a Syndra para 5 Pop Playero. Si vas adelante, sube antes a 7 para desbloquear a Zac.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea por 7 Pop Playero y Yuumi. Mejora a tus portadores de ítems antes de subir más.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con una ficha de cada coste, del 1 al 5, en casillas de Pop Playero desbloqueas a Taliyah. Guarda la primera de coste 5 que te salga.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Graves",
+        "bis": [
+          "Guantelete de Sterak",
+          "Mano de la Justicia",
+          "La Sanguinaria"
+        ],
+        "substitutes": [
+          "Filo de la Noche",
+          "Último Suspiro"
+        ]
+      },
+      "slammableItems": [
+        "Armadura Pétrea"
+      ],
+      "damageProfile": "mixto",
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Taric",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Renekton",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 2],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Zoe",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Taric",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Renekton",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 5],
+              "temporary": true,
+              "sellAt": "4-1"
+            },
+            {
+              "name": "Syndra",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Zoe",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Taliyah",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Lanza de Shojin",
+                "Sombrero Mortífero de Rabadon"
+              ]
+            },
+            {
+              "name": "Graves",
+              "pos": [1, 4],
+              "items": [
+                "Guantelete de Sterak",
+                "Mano de la Justicia",
+                "La Sanguinaria"
+              ]
+            },
+            {
+              "name": "Zac",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Armadura de Warmog",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Yuumi",
+              "pos": [3, 4],
+              "items": [
+                "Morellonomicón",
+                "Báculo del Vacío"
+              ]
+            },
+            {
+              "name": "Pyke",
+              "pos": [1, 2]
+            },
+            {
+              "name": "Syndra",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Renekton",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Illaoi",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Taric",
+              "pos": [0, 5]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.56,
+        "top4": 49.4,
+        "win": 9.6,
+        "games": 53497
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura Pop Playero mejorada con un aumento de economía",
+        "Emblema de Pop Playero"
+      ],
+      "augments": [
+        "Rerroleo Épico",
+        "Entrenamiento de Guardaespaldas",
+        "Corona Pop Playero",
+        "Fabricante de Varas II",
+        "Cola Dúo",
+        "Acero Dorado",
+        "Guarida del Barón",
+        "Forja Portátil"
+      ]
+    },
+    {
+      "id": "xayah-wukong-gufeng-fast8",
+      "name": "Xayah y Wukong (Gu Feng)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Xayah",
+          "role": "carry",
+          "note": "Atrás",
+          "pos": [3, 6],
+          "items": [
+            "Filo del Infinito",
+            "Lanza de Shojin",
+            "Último Suspiro"
+          ]
+        },
+        {
+          "name": "Wukong",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea con una condición",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Janna",
+          "note": "Atrás. Frente al carry rival. Se desbloquea con una condición",
+          "pos": [3, 0],
+          "items": [
+            "Morellonomicón",
+            "Sombrero Mortífero de Rabadon",
+            "Lanza de Shojin"
+          ]
+        },
+        {
+          "name": "Lee Sin",
+          "note": "Segunda fila. Ítems AD sobrantes. Se desbloquea con una condición",
+          "pos": [1, 4]
+        },
+        {
+          "name": "Dr. Mundo",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Leona",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "K'Sante",
+          "note": "Frontal",
+          "pos": [0, 5]
+        },
+        {
+          "name": "Miss Fortune",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Alune",
+          "note": "Atrás. Se desbloquea en nivel 7",
+          "pos": [3, 2]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Nasus",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Jax",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Samira",
+          "holdsFor": "carry",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        },
+        {
+          "name": "Gnar",
+          "sellAt": "3-2",
+          "note": "Atrás"
+        },
+        {
+          "name": "Ezreal",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        },
+        {
+          "name": "Yone",
+          "sellAt": "4-2",
+          "note": "Segunda fila"
+        },
+        {
+          "name": "Draven",
+          "sellAt": "4-2",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Xayah",
+        "bis": [
+          "Filo del Infinito",
+          "Lanza de Shojin",
+          "Último Suspiro"
+        ],
+        "substitutes": [
+          "Mejora Azul",
+          "Mangual del Guerrero"
+        ]
+      },
+      "tank": {
+        "unit": "Wukong",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Armadura de Warmog"
+        ],
+        "substitutes": [
+          "Espíritu Firme"
+        ]
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura AD con racha de victorias. Prioriza Espadones.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Si encuentras a Xayah, ponla de inmediato: Wukong se desbloquea con el daño de tus aliados mientras ella está en el tablero.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Rolea por Xayah y Wukong a 2 estrellas. Mantén tu interés: también desbloquea a Janna.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Sube a 9 por Janna, Lee Sin y otras de coste 5.",
+          "levels": "Nivel 9 en 5-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "damageProfile": "ad",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Nasus",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Jax",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Samira",
+              "pos": [3, 6],
+              "items": [
+                "Filo del Infinito",
+                "Lanza de Shojin"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "carry"
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 5],
+              "temporary": true,
+              "sellAt": "3-2"
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "K'Sante",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Ezreal",
+              "pos": [3, 0],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Yone",
+              "pos": [1, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Draven",
+              "pos": [3, 5],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Xayah",
+              "pos": [3, 6],
+              "items": [
+                "Filo del Infinito",
+                "Lanza de Shojin"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Xayah",
+              "pos": [3, 6],
+              "items": [
+                "Filo del Infinito",
+                "Lanza de Shojin",
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "Wukong",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Janna",
+              "pos": [3, 0],
+              "items": [
+                "Morellonomicón",
+                "Sombrero Mortífero de Rabadon",
+                "Lanza de Shojin"
+              ]
+            },
+            {
+              "name": "Lee Sin",
+              "pos": [1, 4]
+            },
+            {
+              "name": "Dr. Mundo",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 2]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 5]
+            },
+            {
+              "name": "Miss Fortune",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Alune",
+              "pos": [3, 2]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.69,
+        "top4": 45.0,
+        "win": 14.5,
+        "games": 147395
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-2"
+      },
+      "playWhen": [
+        "Xayah temprano en Etapa 3 con componentes AD"
+      ],
+      "avoidWhen": [
+        "No encuentras a Xayah pronto: 4 Gu Feng es muy difícil de completar"
+      ],
+      "augments": [
+        "Todo lo que brilla",
+        "Entrenamiento de Guardaespaldas",
+        "Rerroleo Épico",
+        "Poder Mejorado",
+        "Paquete de Mejora ++",
+        "Espada Desmedida",
+        "Ábrete Camino",
+        "Protección Prometida"
+      ]
+    },
+    {
+      "id": "aphelios-heartsteel-fast8",
+      "name": "Aphelios y K'Sante (Heartsteel)",
+      "archetype": "fast8",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Aphelios",
+          "role": "carry",
+          "note": "Atrás. Se desbloquea con una condición",
+          "pos": [3, 6],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Filo del Infinito",
+            "Último Suspiro"
+          ]
+        },
+        {
+          "name": "K'Sante",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Juramento del Protector"
+          ]
+        },
+        {
+          "name": "Leona",
+          "note": "Frontal. Segundo tanque",
+          "pos": [0, 4],
+          "items": [
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Yone",
+          "note": "Segunda fila",
+          "pos": [1, 4]
+        },
+        {
+          "name": "Dr. Mundo",
+          "note": "Frontal",
+          "pos": [0, 2]
+        },
+        {
+          "name": "Alune",
+          "note": "Atrás. Se desbloquea en nivel 7",
+          "pos": [3, 2]
+        },
+        {
+          "name": "Ezreal",
+          "note": "Atrás",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Sett",
+          "note": "Frontal",
+          "pos": [0, 5]
+        },
+        {
+          "name": "Kayn",
+          "note": "Segunda fila",
+          "pos": [1, 2]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Elise",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        }
+      ],
+      "carry": {
+        "unit": "Aphelios",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Filo del Infinito",
+          "Último Suspiro"
+        ],
+        "substitutes": [
+          "Furia del Kraken",
+          "Mangual del Guerrero"
+        ]
+      },
+      "tank": {
+        "unit": "K'Sante",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Juramento del Protector"
+        ],
+        "substitutes": [
+          "Armadura de Warmog"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Vocalista",
+        "Emblema de HEARTSTEEL"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura Heartsteel con racha. Kayn y Ezreal guardan los ítems. No gastes de más en ítems de carry: necesitas dos tanques completos.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Suma a K'Sante. En nivel 7, con 4 Heartsteel o Prodigio distintos, desbloqueas a Alune.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Consigue a Yone o a Alune a 2 estrellas: así se desbloquea Aphelios.",
+          "levels": "Nivel 7 en 4-1 y nivel 8 en 4-2."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Una vez estable, sube a 9 por fichas de coste 5.",
+          "levels": "Nivel 9 en 5-5."
+        }
+      },
+      "teamPlannerCode": "",
+      "slammableItems": [
+        "Espadafuria de Guinsoo"
+      ],
+      "damageProfile": "ad",
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Sett",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Elise",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Kayn",
+              "pos": [1, 4]
+            },
+            {
+              "name": "Ezreal",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito"
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "K'Sante",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Juramento del Protector"
+              ]
+            },
+            {
+              "name": "Sett",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Yone",
+              "pos": [1, 4]
+            },
+            {
+              "name": "Kayn",
+              "pos": [1, 2]
+            },
+            {
+              "name": "Ezreal",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Aphelios",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Filo del Infinito",
+                "Último Suspiro"
+              ]
+            },
+            {
+              "name": "K'Sante",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Juramento del Protector"
+              ]
+            },
+            {
+              "name": "Leona",
+              "pos": [0, 4],
+              "items": [
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Yone",
+              "pos": [1, 4]
+            },
+            {
+              "name": "Dr. Mundo",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Alune",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Ezreal",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Sett",
+              "pos": [0, 5]
+            },
+            {
+              "name": "Kayn",
+              "pos": [1, 2]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.73,
+        "top4": 45.4,
+        "win": 10.2,
+        "games": 292006
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "playWhen": [
+        "Apertura Heartsteel y un aumento de economía",
+        "Emblema de Vocalista para Dr. Mundo u otro tanque"
+      ],
+      "augments": [
+        "Gran Solo",
+        "Entrenamiento de Guardaespaldas",
+        "Cocina del Estratega",
+        "Regalías",
+        "Verticalidad II",
+        "De Fiesta",
+        "Cinturón XL",
+        "Cuartazo"
+      ]
+    },
+    {
+      "id": "senna-truedamage-reroll",
+      "name": "Senna y Yasuo (True Damage)",
+      "archetype": "reroll",
+      "tier": "B",
+      "units": [
+        {
+          "name": "Senna",
+          "role": "carry",
+          "note": "Atrás",
+          "pos": [3, 6],
+          "items": [
+            "Lanza de Shojin",
+            "Filo del Infinito",
+            "Mejora Azul"
+          ]
+        },
+        {
+          "name": "Amumu",
+          "role": "tank",
+          "note": "Frontal. Sin aliados al lado, para su bono de armaduras",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Crownguard",
+            "Apariencia Espiritual"
+          ]
+        },
+        {
+          "name": "Yasuo",
+          "note": "Segunda fila. Se desbloquea en nivel 7",
+          "pos": [1, 4],
+          "items": [
+            "Filo de la Noche",
+            "Filo del Infinito",
+            "Mano de la Justicia"
+          ]
+        },
+        {
+          "name": "Akali",
+          "unitId": "DA_Akali_TrueDamage19",
+          "note": "Tercera fila. Ítems sobrantes. Se desbloquea con una condición",
+          "pos": [2, 0]
+        },
+        {
+          "name": "Ekko",
+          "note": "Frontal",
+          "pos": [0, 6]
+        },
+        {
+          "name": "Yone",
+          "note": "Segunda fila",
+          "pos": [1, 1]
+        },
+        {
+          "name": "Kennen",
+          "note": "Frontal",
+          "pos": [0, 0]
+        },
+        {
+          "name": "Xayah",
+          "note": "Atrás",
+          "pos": [3, 4]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Lillia",
+          "sellAt": "3-2",
+          "note": "Frontal"
+        },
+        {
+          "name": "Qiyana",
+          "sellAt": "3-7",
+          "note": "Segunda fila"
+        },
+        {
+          "name": "Gragas",
+          "sellAt": "3-7",
+          "note": "Tercera fila"
+        },
+        {
+          "name": "Lucian",
+          "sellAt": "3-7",
+          "note": "Atrás"
+        }
+      ],
+      "carry": {
+        "unit": "Senna",
+        "bis": [
+          "Lanza de Shojin",
+          "Filo del Infinito",
+          "Mejora Azul"
+        ],
+        "substitutes": [
+          "Coleccionista de Oro",
+          "Amanecer Plateado",
+          "Carapescado"
+        ]
+      },
+      "tank": {
+        "unit": "Amumu",
+        "bis": [
+          "Armadura Pétrea",
+          "Crownguard",
+          "Apariencia Espiritual"
+        ],
+        "substitutes": []
+      },
+      "emblems_priority": [
+        "Emblema de True Damage"
+      ],
+      "utilities": [
+        "anti_heal",
+        "armor_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Activa 3 True Damage cuanto antes. Con una apertura fuerte juega la Cara A para ganar; si no puedes armar nada útil, la Cara B para perder.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Busca 5 True Damage. Si vienes perdiendo mucho, sube a 7 en 3-5, estabiliza y cobra.",
+          "levels": "Nivel 6 en 3-2 y nivel 7 en 3-7."
+        },
+        "4": {
+          "action": "roll",
+          "economy": "Ten a Senna y un tanque a 2 estrellas en 4-1. Después rolea el oro sobre 50 o sube por fichas de coste 5.",
+          "levels": "Quédate en nivel 7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Con tus 3 estrellas listas, sube por fichas de coste 5.",
+          "levels": "Nivel 8 en 5-5 y nivel 9 en 6-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Yasuo",
+        "bis": [
+          "Filo de la Noche",
+          "Filo del Infinito",
+          "Mano de la Justicia"
+        ],
+        "substitutes": [
+          "Guantelete de Sterak"
+        ]
+      },
+      "damageProfile": "ad",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Lillia",
+              "pos": [0, 3],
+              "items": [
+                "Apariencia Espiritual"
+              ],
+              "temporary": true,
+              "sellAt": "3-2"
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Qiyana",
+              "pos": [1, 4],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Senna",
+              "pos": [3, 6],
+              "items": [
+                "Lanza de Shojin"
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 6]
+            },
+            {
+              "name": "Gragas",
+              "pos": [2, 5],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Lucian",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "3-7"
+            },
+            {
+              "name": "Senna",
+              "pos": [3, 6],
+              "items": [
+                "Lanza de Shojin",
+                "Filo del Infinito"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Senna",
+              "pos": [3, 6],
+              "items": [
+                "Lanza de Shojin",
+                "Filo del Infinito",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Amumu",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Crownguard",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Yasuo",
+              "pos": [1, 4],
+              "items": [
+                "Filo de la Noche",
+                "Filo del Infinito",
+                "Mano de la Justicia"
+              ]
+            },
+            {
+              "name": "Akali",
+              "unitId": "DA_Akali_TrueDamage19",
+              "pos": [2, 0]
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 6]
+            },
+            {
+              "name": "Yone",
+              "pos": [1, 1]
+            },
+            {
+              "name": "Kennen",
+              "pos": [0, 0]
+            },
+            {
+              "name": "Xayah",
+              "pos": [3, 4]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.76,
+        "top4": 44.7,
+        "win": 12.5,
+        "games": 82574
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "3-7",
+        "8": "5-5",
+        "9": "6-2"
+      },
+      "playWhen": [
+        "Apertura True Damage",
+        "Componentes AD para Senna: Espadón y Lágrima"
+      ],
+      "avoidWhen": [
+        "Es tu primera vez: es de las más difíciles"
+      ],
+      "augments": [
+        "Del dolor a la pasión",
+        "Bolsa de Sorpresas Heroica ++",
+        "Fabricante de Espadas II",
+        "Legión de Tres",
+        "Fuego Concentrado",
+        "Cañón de Cristal II",
+        "Ábrete Camino",
+        "Corona de True Damage"
+      ]
+    },
+    {
+      "id": "mordekaiser-pentakill-fast9",
+      "name": "Mordekaiser (Pentakill)",
+      "archetype": "fast9",
+      "tier": "C",
+      "units": [
+        {
+          "name": "Mordekaiser",
+          "role": "carry",
+          "note": "Tercera fila, en un extremo. Pide 9 niveles de estrella Pentakill",
+          "pos": [2, 0],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "La Sanguinaria",
+            "Filo de la Noche"
+          ]
+        },
+        {
+          "name": "Yorick",
+          "role": "tank",
+          "note": "Frontal",
+          "pos": [0, 2],
+          "items": [
+            "Armadura de Warmog",
+            "Armadura Pétrea",
+            "Juramento del Protector"
+          ]
+        },
+        {
+          "name": "Mel",
+          "note": "Atrás. Morellonomicón, Báculo del Vacío y Mejora Azul",
+          "pos": [3, 1],
+          "items": [
+            "Báculo del Vacío",
+            "Mejora Azul",
+            "Morellonomicón"
+          ]
+        },
+        {
+          "name": "Nidalee",
+          "note": "Atrás. Rabadon, Guantelete y Mangual",
+          "pos": [3, 3],
+          "items": [
+            "Sombrero Mortífero de Rabadon",
+            "Guantelete Deslumbrante",
+            "Mangual del Guerrero"
+          ]
+        },
+        {
+          "name": "Garen",
+          "note": "Frontal. Tanque si no mejoras a Yorick",
+          "pos": [0, 3]
+        },
+        {
+          "name": "Rell",
+          "note": "Frontal. Ítems sobrantes. Con emblema Pentakill, cámbiala por Kayle",
+          "pos": [0, 6]
+        },
+        {
+          "name": "Viego",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Karthus",
+          "note": "Atrás. Guarda los ítems AP al inicio",
+          "pos": [3, 6]
+        },
+        {
+          "name": "Olaf",
+          "note": "Frontal",
+          "pos": [0, 5]
+        }
+      ],
+      "holders": [
+        {
+          "name": "Braum",
+          "holdsFor": "tank",
+          "sellAt": "4-2",
+          "note": "Warmog"
+        },
+        {
+          "name": "Annie",
+          "holdsFor": "tank",
+          "sellAt": "4-2"
+        },
+        {
+          "name": "Gnar",
+          "sellAt": "4-2"
+        },
+        {
+          "name": "Ekko",
+          "sellAt": "4-2"
+        }
+      ],
+      "carry": {
+        "unit": "Mordekaiser",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "La Sanguinaria",
+          "Filo de la Noche"
+        ],
+        "substitutes": [
+          "Capa Mercurial",
+          "Yelmo Adaptable",
+          "Sombrero Mortífero de Rabadon"
+        ]
+      },
+      "tank": {
+        "unit": "Yorick",
+        "bis": [
+          "Armadura de Warmog",
+          "Armadura Pétrea",
+          "Juramento del Protector"
+        ],
+        "substitutes": [
+          "Apariencia Espiritual",
+          "Garra de Dragón",
+          "Vesta Espinosa"
+        ]
+      },
+      "emblems_priority": [
+        "Emblema de Pentakill",
+        "Emblema de Fulminador"
+      ],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Apertura Pentakill. Prioriza componentes AP y de Mordekaiser en el carrusel.",
+          "levels": "Nivel 4 en 2-1 si tienes unidades mejoradas e ítems; nivel 5 en 2-5."
+        },
+        "3": {
+          "action": "level",
+          "economy": "Guarda y mejora tus Pentakill: acercan el desbloqueo de Mordekaiser.",
+          "levels": "Nivel 6 en 3-2."
+        },
+        "4": {
+          "action": "level",
+          "economy": "En nivel 8 rolea por tus carries.",
+          "levels": "Nivel 7 en 4-1. Nivel 8 entre 4-2 y 4-7."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Ve a nivel 9 para completar el tablero.",
+          "levels": "Nivel 9 entre 5-5 y 6-1."
+        }
+      },
+      "teamPlannerCode": "0244b41d41943f42240143940b447000TFTSet19",
+      "secondaryCarry": {
+        "unit": "Mel",
+        "bis": [
+          "Báculo del Vacío",
+          "Mejora Azul",
+          "Morellonomicón"
+        ]
+      },
+      "augmentBias": [
+        "econ"
+      ],
+      "boards": {
+        "early": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Gnar",
+              "pos": [3, 4],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 4],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            }
+          ]
+        },
+        "mid": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Braum",
+              "pos": [0, 4],
+              "items": [
+                "Armadura de Warmog"
+              ],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            },
+            {
+              "name": "Ekko",
+              "pos": [0, 1],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Gnar",
+              "pos": [3, 3],
+              "temporary": true,
+              "sellAt": "4-2"
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 6],
+              "items": [
+                "Guantelete Deslumbrante",
+                "Mejora Azul"
+              ]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Annie",
+              "pos": [0, 3],
+              "temporary": true,
+              "sellAt": "4-2",
+              "holdsFor": "tank"
+            }
+          ]
+        },
+        "final": {
+          "source": "guide",
+          "units": [
+            {
+              "name": "Mel",
+              "pos": [3, 1],
+              "items": [
+                "Báculo del Vacío",
+                "Mejora Azul",
+                "Morellonomicón"
+              ]
+            },
+            {
+              "name": "Karthus",
+              "pos": [3, 6]
+            },
+            {
+              "name": "Yorick",
+              "pos": [0, 2],
+              "items": [
+                "Armadura de Warmog",
+                "Armadura Pétrea",
+                "Juramento del Protector"
+              ]
+            },
+            {
+              "name": "Garen",
+              "pos": [0, 3]
+            },
+            {
+              "name": "Viego",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Rell",
+              "pos": [0, 6]
+            },
+            {
+              "name": "Mordekaiser",
+              "pos": [2, 0],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "La Sanguinaria",
+                "Filo de la Noche"
+              ]
+            },
+            {
+              "name": "Nidalee",
+              "pos": [3, 3],
+              "items": [
+                "Sombrero Mortífero de Rabadon",
+                "Guantelete Deslumbrante",
+                "Mangual del Guerrero"
+              ]
+            },
+            {
+              "name": "Olaf",
+              "pos": [0, 5]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 3.92,
+        "top4": 60.6,
+        "win": 16.1,
+        "games": 68625
+      },
+      "levelPlan": {
+        "4": "2-1",
+        "5": "2-5",
+        "6": "3-2",
+        "7": "4-1",
+        "8": "4-2",
+        "9": "5-5"
+      },
+      "statsNote": "Es difícil: suele completarla quien ya va ganando. Por eso promedia tan bien con un tier bajo.",
+      "playWhen": [
+        "Apertura Pentakill con fichas mejoradas",
+        "Espadafuria de Guinsoo temprano"
+      ],
+      "avoidWhen": [
+        "No tienes Espadafuria: empiezas débil"
+      ],
+      "augments": [
+        "Asesinato Doble Veloz",
+        "Tormenta Creciente",
+        "Mente Saturada",
+        "Entrenamiento de Guardaespaldas",
+        "Volver al Ruedo",
+        "Guarida del Barón",
+        "Corona de Coreografía",
+        "Pérdida Calculada"
+      ]
+    },
+    {
+      "id": "ziggs-seraphine-hyperpop-reroll",
+      "name": "Ziggs y Seraphine (Hyperpop)",
+      "archetype": "reroll",
+      "tier": "C",
+      "units": [
+        {
+          "name": "Ziggs",
+          "role": "carry",
+          "note": "Atrás",
+          "pos": [3, 6],
+          "items": [
+            "Espadafuria de Guinsoo",
+            "Guantelete Deslumbrante",
+            "Mangual del Guerrero"
+          ]
+        },
+        {
+          "name": "Kobuko",
+          "role": "tank",
+          "note": "Frontal. Se desbloquea con una condición",
+          "pos": [0, 3],
+          "items": [
+            "Armadura Pétrea",
+            "Apariencia Espiritual",
+            "Armadura de Warmog"
+          ]
+        },
+        {
+          "name": "Seraphine",
+          "note": "Atrás. Se desbloquea con una condición",
+          "pos": [3, 0],
+          "items": [
+            "Báculo del Vacío",
+            "Lanza de Shojin",
+            "Morellonomicón"
+          ]
+        },
+        {
+          "name": "Teemo",
+          "note": "Atrás. Se desbloquea con una condición",
+          "pos": [3, 4]
+        },
+        {
+          "name": "Lulu",
+          "note": "Atrás. Guarda los ítems de Teemo. Se desbloquea con una condición",
+          "pos": [3, 2]
+        },
+        {
+          "name": "Tristana",
+          "note": "Atrás. Ítems AD, si te salen. Se desbloquea con una condición",
+          "pos": [3, 5]
+        },
+        {
+          "name": "Garen",
+          "note": "Frontal",
+          "pos": [0, 4]
+        },
+        {
+          "name": "Swain",
+          "note": "Frontal",
+          "pos": [0, 2]
+        }
+      ],
+      "holders": [],
+      "carry": {
+        "unit": "Ziggs",
+        "bis": [
+          "Espadafuria de Guinsoo",
+          "Guantelete Deslumbrante",
+          "Mangual del Guerrero"
+        ],
+        "substitutes": []
+      },
+      "tank": {
+        "unit": "Kobuko",
+        "bis": [
+          "Armadura Pétrea",
+          "Apariencia Espiritual",
+          "Armadura de Warmog"
+        ],
+        "substitutes": []
+      },
+      "emblems_priority": [],
+      "utilities": [
+        "anti_heal",
+        "mr_shred"
+      ],
+      "stageNotes": {
+        "2": {
+          "action": "save",
+          "economy": "Ziggs a 2 estrellas con un ítem desbloquea a Kobuko. Actualiza la tienda 4 veces antes del carrusel para desbloquear a Seraphine.",
+          "levels": "Nivel 4 en 2-3. No compres experiencia."
+        },
+        "3": {
+          "action": "roll",
+          "economy": "En nivel 5, rolea solo el oro sobre 50 por Ziggs, Kobuko, Seraphine y Lulu. Completa a Ziggs y a Kobuko.",
+          "levels": "Nivel 5 en 3-2 y nivel 6 en 3-7."
+        },
+        "4": {
+          "action": "level",
+          "economy": "Termina tus 3 estrellas y sube por más frente.",
+          "levels": "Nivel 7 en 4-5."
+        },
+        "5+": {
+          "action": "level",
+          "economy": "Teemo a 2 estrellas con ítems es tu techo.",
+          "levels": "Nivel 8 en 5-2 y nivel 9 en 6-2."
+        }
+      },
+      "teamPlannerCode": "",
+      "secondaryCarry": {
+        "unit": "Seraphine",
+        "bis": [
+          "Báculo del Vacío",
+          "Lanza de Shojin",
+          "Morellonomicón"
+        ],
+        "substitutes": []
+      },
+      "slammableItems": [
+        "Espadafuria de Guinsoo",
+        "Armadura Pétrea"
+      ],
+      "damageProfile": "ap",
+      "boards": {
+        "early": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Kobuko",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea"
+              ]
+            },
+            {
+              "name": "Lulu",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0]
+            },
+            {
+              "name": "Ziggs",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo"
+              ]
+            }
+          ]
+        },
+        "mid": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Kobuko",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual"
+              ]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 2]
+            },
+            {
+              "name": "Lulu",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Tristana",
+              "pos": [3, 5]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0],
+              "items": [
+                "Báculo del Vacío"
+              ]
+            },
+            {
+              "name": "Ziggs",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Guantelete Deslumbrante"
+              ]
+            }
+          ]
+        },
+        "final": {
+          "source": "auto",
+          "units": [
+            {
+              "name": "Ziggs",
+              "pos": [3, 6],
+              "items": [
+                "Espadafuria de Guinsoo",
+                "Guantelete Deslumbrante",
+                "Mangual del Guerrero"
+              ]
+            },
+            {
+              "name": "Kobuko",
+              "pos": [0, 3],
+              "items": [
+                "Armadura Pétrea",
+                "Apariencia Espiritual",
+                "Armadura de Warmog"
+              ]
+            },
+            {
+              "name": "Seraphine",
+              "pos": [3, 0],
+              "items": [
+                "Báculo del Vacío",
+                "Lanza de Shojin",
+                "Morellonomicón"
+              ]
+            },
+            {
+              "name": "Teemo",
+              "pos": [3, 4]
+            },
+            {
+              "name": "Lulu",
+              "pos": [3, 2]
+            },
+            {
+              "name": "Tristana",
+              "pos": [3, 5]
+            },
+            {
+              "name": "Garen",
+              "pos": [0, 4]
+            },
+            {
+              "name": "Swain",
+              "pos": [0, 2]
+            }
+          ]
+        }
+      },
+      "stats": {
+        "avg": 4.61,
+        "top4": 47.3,
+        "win": 15.2,
+        "games": 117141
+      },
+      "levelPlan": {
+        "4": "2-3",
+        "5": "3-2",
+        "6": "3-7",
+        "7": "4-5",
+        "8": "5-2",
+        "9": "6-2"
+      },
+      "playWhen": [
+        "Ziggs a 2 estrellas temprano",
+        "Aumento de reroll y componentes AP"
+      ],
+      "augments": [
+        "rerrolear.exe",
+        "Aprendiz de Hechicero",
+        "Boleto Prismático",
+        "Fabricante de Varas",
+        "Fabricante de Varas II",
+        "Solo Pétreo",
+        "Primeras Lecciones",
+        "Terquedad"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1813 @@
+{
+ "schemaVersion": 1,
+ "set": 19,
+ "patch": "16.24.1",
+ "sources": {
+  "catalog": "Data Dragon 16.24.1 (oficial)",
+  "recipes": "CommunityDragon 16.24.8469498+branch.releases-16-24.content.release (no oficial)",
+  "tags": "Derivadas de efectos de CommunityDragon; los valores pueden venir de sets anteriores"
+ },
+ "components": [
+  {
+   "id": "DA_Component_BFSword",
+   "nameEs": "Espadón",
+   "nameEn": "B.F. Sword",
+   "icon": "icons/DA_Component_BFSword.webp"
+  },
+  {
+   "id": "DA_Component_RecurveBow",
+   "nameEs": "Arco Recurvado",
+   "nameEn": "Recurve Bow",
+   "icon": "icons/DA_Component_RecurveBow.webp"
+  },
+  {
+   "id": "DA_Component_NeedlesslyLargeRod",
+   "nameEs": "Vara Innecesariamente Grande",
+   "nameEn": "Needlessly Large Rod",
+   "icon": "icons/DA_Component_NeedlesslyLargeRod.webp"
+  },
+  {
+   "id": "DA_Component_TearOfTheGoddess",
+   "nameEs": "Lágrima de la Diosa",
+   "nameEn": "Tear Of The Goddess",
+   "icon": "icons/DA_Component_TearOfTheGoddess.webp"
+  },
+  {
+   "id": "DA_Component_ChainVest",
+   "nameEs": "Cota de Malla",
+   "nameEn": "Chain Vest",
+   "icon": "icons/DA_Component_ChainVest.webp"
+  },
+  {
+   "id": "DA_Component_NegatronCloak",
+   "nameEs": "Capa de Negatrones",
+   "nameEn": "Negatron Cloak",
+   "icon": "icons/DA_Component_NegatronCloak.webp"
+  },
+  {
+   "id": "DA_Component_GiantsBelt",
+   "nameEs": "Cinturón de Gigante",
+   "nameEn": "Giant's Belt",
+   "icon": "icons/DA_Component_GiantsBelt.webp"
+  },
+  {
+   "id": "DA_Component_SparringGloves",
+   "nameEs": "Guantes de Combate",
+   "nameEn": "Sparring Gloves",
+   "icon": "icons/DA_Component_SparringGloves.webp"
+  },
+  {
+   "id": "DA_Component_Spatula",
+   "nameEs": "Espátula",
+   "nameEn": "Spatula",
+   "icon": "icons/DA_Component_Spatula.webp"
+  },
+  {
+   "id": "DA_Component_FryingPan",
+   "nameEs": "Sartén",
+   "nameEn": "Frying Pan",
+   "icon": "icons/DA_Component_FryingPan.webp"
+  }
+ ],
+ "items": [
+  {
+   "id": "DA_SpiritVisage",
+   "nameEs": "Apariencia Espiritual",
+   "nameEn": "Spirit Visage",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_GiantsBelt",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [
+    "mana",
+    "tank"
+   ],
+   "icon": "icons/DA_SpiritVisage.webp"
+  },
+  {
+   "id": "DA_WarmogsArmor",
+   "nameEs": "Armadura de Warmog",
+   "nameEn": "Warmog's Armor",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_GiantsBelt",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [
+    "tank"
+   ],
+   "icon": "icons/DA_WarmogsArmor.webp"
+  },
+  {
+   "id": "DA_GargoyleStoneplate",
+   "nameEs": "Armadura Pétrea",
+   "nameEn": "Gargoyle Stoneplate",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_ChainVest",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "tank"
+   ],
+   "icon": "icons/DA_GargoyleStoneplate.webp"
+  },
+  {
+   "id": "DA_ArchangelsStaff",
+   "nameEs": "Báculo del Arcángel",
+   "nameEn": "Archangel's Staff",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NeedlesslyLargeRod",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [
+    "mana",
+    "ap"
+   ],
+   "icon": "icons/DA_ArchangelsStaff.webp"
+  },
+  {
+   "id": "DA_VoidStaff",
+   "nameEs": "Báculo del Vacío",
+   "nameEn": "Void Staff",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [
+    "mr_shred",
+    "mana",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_VoidStaff.webp"
+  },
+  {
+   "id": "DA_SunfireCape",
+   "nameEs": "Capa de Fuego Solar",
+   "nameEn": "Sunfire Cape",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_ChainVest",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [
+    "anti_heal",
+    "tank"
+   ],
+   "icon": "icons/DA_SunfireCape.webp"
+  },
+  {
+   "id": "DA_Quicksilver",
+   "nameEs": "Capa Mercurial",
+   "nameEn": "Quicksilver",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NegatronCloak",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "atk_speed"
+   ],
+   "icon": "icons/DA_Quicksilver.webp"
+  },
+  {
+   "id": "DA_IonicSpark",
+   "nameEs": "Chispa Iónica",
+   "nameEn": "Ionic Spark",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NeedlesslyLargeRod",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "mr_shred",
+    "tank",
+    "ap"
+   ],
+   "icon": "icons/DA_IonicSpark.webp"
+  },
+  {
+   "id": "DA_Crownguard",
+   "nameEs": "Crownguard",
+   "nameEn": "Crownguard",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NeedlesslyLargeRod",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [
+    "tank",
+    "ap"
+   ],
+   "icon": "icons/DA_Crownguard.webp"
+  },
+  {
+   "id": "DA_NashorsTooth",
+   "nameEs": "Diente de Nashor",
+   "nameEn": "Nashor's Tooth",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [
+    "mana",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_NashorsTooth.webp"
+  },
+  {
+   "id": "DA_GuinsoosRageblade",
+   "nameEs": "Espadafuria de Guinsoo",
+   "nameEn": "Guinsoo's Rageblade",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_GuinsoosRageblade.webp"
+  },
+  {
+   "id": "DA_SteadfastHeart",
+   "nameEs": "Espíritu Firme",
+   "nameEn": "Steadfast Heart",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_ChainVest",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "tank"
+   ],
+   "icon": "icons/DA_SteadfastHeart.webp"
+  },
+  {
+   "id": "DA_Deathblade",
+   "nameEs": "Filo de la Muerte",
+   "nameEn": "Deathblade",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_BFSword"
+   ],
+   "tags": [
+    "ad"
+   ],
+   "icon": "icons/DA_Deathblade.webp"
+  },
+  {
+   "id": "DA_EdgeOfNight",
+   "nameEs": "Filo de la Noche",
+   "nameEn": "Edge of Night",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [
+    "ad",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_EdgeOfNight.webp"
+  },
+  {
+   "id": "DA_InfinityEdge",
+   "nameEs": "Filo del Infinito",
+   "nameEn": "Infinity Edge",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "ad"
+   ],
+   "icon": "icons/DA_InfinityEdge.webp"
+  },
+  {
+   "id": "DA_KrakensFury",
+   "nameEs": "Furia del Kraken",
+   "nameEn": "Kraken's Fury",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "ad",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_KrakensFury.webp"
+  },
+  {
+   "id": "DA_DragonsClaw",
+   "nameEs": "Garra de Dragón",
+   "nameEn": "Dragon's Claw",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NegatronCloak",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "tank"
+   ],
+   "icon": "icons/DA_DragonsClaw.webp"
+  },
+  {
+   "id": "DA_SteraksGage",
+   "nameEs": "Guantelete de Sterak",
+   "nameEn": "Sterak's Gage",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [
+    "tank",
+    "ad"
+   ],
+   "icon": "icons/DA_SteraksGage.webp"
+  },
+  {
+   "id": "DA_JeweledGauntlet",
+   "nameEs": "Guantelete Deslumbrante",
+   "nameEn": "Jeweled Gauntlet",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_SparringGloves",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [
+    "ap"
+   ],
+   "icon": "icons/DA_JeweledGauntlet.webp"
+  },
+  {
+   "id": "DA_ThiefsGloves",
+   "nameEs": "Guantes de Ladrón",
+   "nameEn": "Thief's Gloves",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_SparringGloves",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [],
+   "icon": "icons/DA_ThiefsGloves.webp"
+  },
+  {
+   "id": "DA_ProtectorsVow",
+   "nameEs": "Juramento del Protector",
+   "nameEn": "Protector's Vow",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_ChainVest",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [
+    "mana",
+    "tank"
+   ],
+   "icon": "icons/DA_ProtectorsVow.webp"
+  },
+  {
+   "id": "DA_Bloodthirster",
+   "nameEs": "La Sanguinaria",
+   "nameEn": "Bloodthirster",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "ad",
+    "ap"
+   ],
+   "icon": "icons/DA_Bloodthirster.webp"
+  },
+  {
+   "id": "DA_SpearOfShojin",
+   "nameEs": "Lanza de Shojin",
+   "nameEn": "Spear of Shojin",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_TearOfTheGoddess",
+    "DA_Component_BFSword"
+   ],
+   "tags": [
+    "mana",
+    "ad",
+    "ap"
+   ],
+   "icon": "icons/DA_SpearOfShojin.webp"
+  },
+  {
+   "id": "DA_StrikersFlail",
+   "nameEs": "Mangual del Guerrero",
+   "nameEn": "Striker's Flail",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_GiantsBelt",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "atk_speed"
+   ],
+   "icon": "icons/DA_StrikersFlail.webp"
+  },
+  {
+   "id": "DA_HandOfJustice",
+   "nameEs": "Mano de la Justicia",
+   "nameEn": "Hand Of Justice",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_TearOfTheGoddess",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "mana",
+    "ad",
+    "ap"
+   ],
+   "icon": "icons/DA_HandOfJustice.webp"
+  },
+  {
+   "id": "DA_Evenshroud",
+   "nameEs": "Manto del Ocaso",
+   "nameEn": "Evenshroud",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NegatronCloak",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [
+    "armor_shred",
+    "tank"
+   ],
+   "icon": "icons/DA_Evenshroud.webp"
+  },
+  {
+   "id": "DA_BlueBuff",
+   "nameEs": "Mejora Azul",
+   "nameEn": "Blue Buff",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_TearOfTheGoddess",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [
+    "mana",
+    "ad",
+    "ap"
+   ],
+   "icon": "icons/DA_BlueBuff.webp"
+  },
+  {
+   "id": "DA_RedBuff",
+   "nameEs": "Mejora roja",
+   "nameEn": "Red Buff",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_RecurveBow"
+   ],
+   "tags": [
+    "anti_heal",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_RedBuff.webp"
+  },
+  {
+   "id": "DA_Morellonomicon",
+   "nameEs": "Morellonomicón",
+   "nameEn": "Morellonomicon",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_GiantsBelt",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [
+    "anti_heal",
+    "mana",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_Morellonomicon.webp"
+  },
+  {
+   "id": "DA_HextechGunblade",
+   "nameEs": "Sablepistola Hextech",
+   "nameEn": "Hextech Gunblade",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_BFSword",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [
+    "mana",
+    "ad",
+    "ap"
+   ],
+   "icon": "icons/DA_HextechGunblade.webp"
+  },
+  {
+   "id": "DA_RabadonsDeathcap",
+   "nameEs": "Sombrero Mortífero de Rabadon",
+   "nameEn": "Rabadon's Deathcap",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_NeedlesslyLargeRod",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [
+    "ap"
+   ],
+   "icon": "icons/DA_RabadonsDeathcap.webp"
+  },
+  {
+   "id": "DA_LastWhisper",
+   "nameEs": "Último Suspiro",
+   "nameEn": "Last Whisper",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [
+    "armor_shred",
+    "ad",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_LastWhisper.webp"
+  },
+  {
+   "id": "DA_TitansResolve",
+   "nameEs": "Valor del Titán",
+   "nameEn": "Titan's Resolve",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [
+    "ad",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_TitansResolve.webp"
+  },
+  {
+   "id": "DA_GiantSlayer",
+   "nameEs": "Verdugo de Gigantes",
+   "nameEn": "Giant Slayer",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_RecurveBow",
+    "DA_Component_BFSword"
+   ],
+   "tags": [
+    "ad",
+    "ap",
+    "atk_speed"
+   ],
+   "icon": "icons/DA_GiantSlayer.webp"
+  },
+  {
+   "id": "DA_BrambleVest",
+   "nameEs": "Vesta Espinosa",
+   "nameEn": "Bramble Vest",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_ChainVest",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [
+    "tank"
+   ],
+   "icon": "icons/DA_BrambleVest.webp"
+  },
+  {
+   "id": "DA_AdaptiveHelm",
+   "nameEs": "Yelmo Adaptable",
+   "nameEn": "Adaptive Helm",
+   "category": "standard",
+   "recipe": [
+    "DA_Component_TearOfTheGoddess",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [
+    "mana"
+   ],
+   "icon": "icons/DA_AdaptiveHelm.webp"
+  },
+  {
+   "id": "DA_TacticiansCape",
+   "nameEs": "Capa de Estratega",
+   "nameEn": "Tactician's Cape",
+   "category": "tactician",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_FryingPan"
+   ],
+   "tags": [],
+   "icon": "icons/DA_TacticiansCape.webp"
+  },
+  {
+   "id": "DA_TacticiansCrown",
+   "nameEs": "Corona de Estratega",
+   "nameEn": "Tacticians Crown",
+   "category": "tactician",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_Spatula"
+   ],
+   "tags": [],
+   "icon": "icons/DA_TacticiansCrown.webp"
+  },
+  {
+   "id": "DA_TacticiansShield",
+   "nameEs": "Escudo de Estrategas",
+   "nameEn": "Tacticians Shield",
+   "category": "tactician",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_FryingPan"
+   ],
+   "tags": [],
+   "icon": "icons/DA_TacticiansShield.webp"
+  },
+  {
+   "id": "DA_Arcanist19_Emblem",
+   "nameEs": "Emblema de Arcanista",
+   "nameEn": "Arcanist Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Arcanist19_Emblem.webp"
+  },
+  {
+   "id": "DA_Swiftstriker19_Emblem",
+   "nameEs": "Emblema de Atacante Veloz",
+   "nameEn": "Swiftstriker Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_RecurveBow"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Swiftstriker19_Emblem.webp"
+  },
+  {
+   "id": "DA_Juggernaut19_Emblem",
+   "nameEs": "Emblema de Coloso",
+   "nameEn": "Juggernaut Emblem",
+   "category": "emblem",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Juggernaut19_Emblem.webp"
+  },
+  {
+   "id": "DA_Choreographer19_Emblem",
+   "nameEs": "Emblema de Coreografía",
+   "nameEn": "Choreographer Emblem",
+   "category": "emblem",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Choreographer19_Emblem.webp"
+  },
+  {
+   "id": "DA_Mosher19_Emblem",
+   "nameEs": "Emblema de Fulminador",
+   "nameEn": "Slayer Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Mosher19_Emblem.webp"
+  },
+  {
+   "id": "DA_Bodyguard19_Emblem",
+   "nameEs": "Emblema de Guardaespaldas",
+   "nameEn": "Bodyguard Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Bodyguard19_Emblem.webp"
+  },
+  {
+   "id": "DA_Heartsteel19_Emblem",
+   "nameEs": "Emblema de HEARTSTEEL",
+   "nameEn": "Heartsteel Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_ChainVest"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Heartsteel19_Emblem.webp"
+  },
+  {
+   "id": "DA_Hitmaker19_Emblem",
+   "nameEs": "Emblema de Hitazos",
+   "nameEn": "Hitmaker Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_BFSword"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Hitmaker19_Emblem.webp"
+  },
+  {
+   "id": "DA_IllBeats19_Emblem",
+   "nameEs": "Emblema de Illbeats",
+   "nameEn": "IllBeats Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [],
+   "icon": "icons/DA_IllBeats19_Emblem.webp"
+  },
+  {
+   "id": "DA_IonicSpark19_Emblem",
+   "nameEs": "Emblema de Ionic Spark",
+   "nameEn": "Ionic Spark Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_NegatronCloak"
+   ],
+   "tags": [],
+   "icon": "icons/DA_IonicSpark19_Emblem.webp"
+  },
+  {
+   "id": "DA_Jazz19_Emblem",
+   "nameEs": "Emblema de Jazz",
+   "nameEn": "Jazz Emblem",
+   "category": "emblem",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Jazz19_Emblem.webp"
+  },
+  {
+   "id": "DA_KDA19_Emblem",
+   "nameEs": "Emblema de K/DA",
+   "nameEn": "K/DA Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_NeedlesslyLargeRod"
+   ],
+   "tags": [],
+   "icon": "icons/DA_KDA19_Emblem.webp"
+  },
+  {
+   "id": "DA_Pentakill19_Emblem",
+   "nameEs": "Emblema de Pentakill",
+   "nameEn": "Pentakill Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_BFSword"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Pentakill19_Emblem.webp"
+  },
+  {
+   "id": "DA_Oceansong19_Emblem",
+   "nameEs": "Emblema de Pop Playero",
+   "nameEn": "Beach Pop Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_TearOfTheGoddess"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Oceansong19_Emblem.webp"
+  },
+  {
+   "id": "DA_Renegade19_Emblem",
+   "nameEs": "Emblema de Renegado",
+   "nameEn": "Renegade Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Renegade19_Emblem.webp"
+  },
+  {
+   "id": "DA_DemonVision19_Emblem",
+   "nameEs": "Emblema de Rock",
+   "nameEn": "Rock Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_SparringGloves"
+   ],
+   "tags": [],
+   "icon": "icons/DA_DemonVision19_Emblem.webp"
+  },
+  {
+   "id": "DA_Virtuosos19_Emblem",
+   "nameEs": "Emblema de Sinfonía",
+   "nameEn": "Classical Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_Spatula",
+    "DA_Component_RecurveBow"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Virtuosos19_Emblem.webp"
+  },
+  {
+   "id": "DA_TrueDamage19_Emblem",
+   "nameEs": "Emblema de True Damage",
+   "nameEn": "True Damage Emblem",
+   "category": "emblem",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_TrueDamage19_Emblem.webp"
+  },
+  {
+   "id": "DA_Frontman19_Emblem",
+   "nameEs": "Emblema de Vocalista",
+   "nameEn": "Frontman Emblem",
+   "category": "emblem",
+   "recipe": [
+    "DA_Component_FryingPan",
+    "DA_Component_GiantsBelt"
+   ],
+   "tags": [],
+   "icon": "icons/DA_Frontman19_Emblem.webp"
+  },
+  {
+   "id": "DA_Artifact_WitsEnd",
+   "nameEs": "Al Filo de la Cordura",
+   "nameEn": "Wit's End",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_WitsEnd.webp"
+  },
+  {
+   "id": "DA_Artifact_SilvermereDawn",
+   "nameEs": "Amanecer Plateado",
+   "nameEn": "Silvermere Dawn",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_SilvermereDawn.webp"
+  },
+  {
+   "id": "DA_Artifact_RapidFireCannon",
+   "nameEs": "Cañón de Fuego Rápido",
+   "nameEn": "Rapid Firecannon",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_RapidFireCannon.webp"
+  },
+  {
+   "id": "DA_Artifact_Fishbones",
+   "nameEs": "Carapescado",
+   "nameEn": "Fishbones",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_Fishbones.webp"
+  },
+  {
+   "id": "DA_Artifact_GoldCollector",
+   "nameEs": "Coleccionista de Oro",
+   "nameEn": "Gold Collector",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_GoldCollector.webp"
+  },
+  {
+   "id": "DA_Artifact_MogulsMail",
+   "nameEs": "Cota del Magnate",
+   "nameEn": "Mogul's Mail",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_MogulsMail.webp"
+  },
+  {
+   "id": "DA_Artifact_LightshieldCrest",
+   "nameEs": "Cresta de Escudo de Luz",
+   "nameEn": "Lightshield Crest",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_LightshieldCrest.webp"
+  },
+  {
+   "id": "DA_Artifact_NavoriFlickerblade",
+   "nameEs": "Cuchillas Raudas",
+   "nameEn": "Flickerblades",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_NavoriFlickerblade.webp"
+  },
+  {
+   "id": "DA_Artifact_DeathsDefiance",
+   "nameEs": "Desafío a la Muerte",
+   "nameEn": "Death's Defiance",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_DeathsDefiance.webp"
+  },
+  {
+   "id": "DA_Artifact_AegisOfDawn",
+   "nameEs": "Égida del Amanecer",
+   "nameEn": "Aegis of Dawn",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_AegisOfDawn.webp"
+  },
+  {
+   "id": "DA_Artifact_AegisOfDusk",
+   "nameEs": "Égida del Ocaso",
+   "nameEn": "Aegis of Dusk",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_AegisOfDusk.webp"
+  },
+  {
+   "id": "DA_Artifact_TheIndomitable",
+   "nameEs": "El Indomable",
+   "nameEn": "The Indomitable",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_TheIndomitable.webp"
+  },
+  {
+   "id": "DA_Artifact_HorizonFocus",
+   "nameEs": "Enfoque al Horizonte",
+   "nameEn": "Horizon Focus",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_HorizonFocus.webp"
+  },
+  {
+   "id": "DA_Artifact_Dawncore",
+   "nameEs": "Esfera del Amanecer",
+   "nameEn": "Dawncore",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_Dawncore.webp"
+  },
+  {
+   "id": "DA_Artifact_GamblersBlade",
+   "nameEs": "Espada del Apostador",
+   "nameEn": "Gambler's Blade",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_GamblersBlade.webp"
+  },
+  {
+   "id": "DA_Artifact_InfinityForce",
+   "nameEs": "Fuerza del Infinito",
+   "nameEn": "Infinity Force",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_InfinityForce.webp"
+  },
+  {
+   "id": "DA_Artifact_VoidGauntlet",
+   "nameEs": "Guantelete del Vacío",
+   "nameEn": "Void Gauntlet",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_VoidGauntlet.webp"
+  },
+  {
+   "id": "DA_Artifact_SeekersArmguard",
+   "nameEs": "Guardabrazo del Buscador",
+   "nameEn": "Seeker's Armguard",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_SeekersArmguard.webp"
+  },
+  {
+   "id": "DA_Artifact_HellfireHatchet",
+   "nameEs": "Hacha de Fuego Infernal",
+   "nameEn": "Hellfire Hatchet",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_HellfireHatchet.webp"
+  },
+  {
+   "id": "DA_Artifact_TitanicHydra",
+   "nameEs": "Hidra Titánica",
+   "nameEn": "Titanic Hydra",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_TitanicHydra.webp"
+  },
+  {
+   "id": "DA_Artifact_ForbiddenIdol",
+   "nameEs": "Ídolo Prohibido",
+   "nameEn": "Forbidden Idol",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_ForbiddenIdol.webp"
+  },
+  {
+   "id": "DA_Artifact_BlightingJewel",
+   "nameEs": "Joya Maldita",
+   "nameEn": "Blighting Jewel",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_BlightingJewel.webp"
+  },
+  {
+   "id": "DA_Artifact_CappaJuice",
+   "nameEs": "Juguito de Gorrito",
+   "nameEn": "Cappa Juice",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_CappaJuice.webp"
+  },
+  {
+   "id": "DA_Artifact_LichBane",
+   "nameEs": "Maldición del Liche",
+   "nameEn": "Lich Bane",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_LichBane.webp"
+  },
+  {
+   "id": "DA_Artifact_Manazane",
+   "nameEs": "Manazane",
+   "nameEn": "Manazane",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_Manazane.webp"
+  },
+  {
+   "id": "DA_Artifact_Mittens",
+   "nameEs": "Mitones",
+   "nameEn": "Mittens",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_Mittens.webp"
+  },
+  {
+   "id": "DA_Artifact_StatikkShiv",
+   "nameEs": "Navaja de Statikk",
+   "nameEn": "Statikk Shiv",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_StatikkShiv.webp"
+  },
+  {
+   "id": "DA_Artifact_EternalPact",
+   "nameEs": "Pacto Eterno",
+   "nameEn": "Eternal Pact",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_EternalPact.webp"
+  },
+  {
+   "id": "DA_Artifact_ZhonyasParadox",
+   "nameEs": "Paradoja de Zhonya",
+   "nameEn": "Zhonya's Paradox",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_ZhonyasParadox.webp"
+  },
+  {
+   "id": "DA_Artifact_Hullcrusher",
+   "nameEs": "Rompecascos",
+   "nameEn": "Hullcrusher",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_Hullcrusher.webp"
+  },
+  {
+   "id": "DA_Item_Artifact_TalismanOfAscension",
+   "nameEs": "Talismán de Ascensión",
+   "nameEn": "Talisman of Ascension",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Item_Artifact_TalismanOfAscension.webp"
+  },
+  {
+   "id": "DA_Artifact_LudensTempest",
+   "nameEs": "Tempestad de Luden",
+   "nameEn": "Luden's Tempest",
+   "category": "artifact",
+   "recipe": null,
+   "tags": [],
+   "icon": "icons/DA_Artifact_LudensTempest.webp"
+  }
+ ],
+ "units": [
+  {
+   "id": "DA_Elise19",
+   "nameEs": "Elise",
+   "nameEn": "Elise",
+   "cost": 1,
+   "icon": "icons/DA_Elise19.webp"
+  },
+  {
+   "id": "DA_Gnar19",
+   "nameEs": "Gnar",
+   "nameEn": "Gnar",
+   "cost": 1,
+   "icon": "icons/DA_Gnar19.webp"
+  },
+  {
+   "id": "DA_Katarina19",
+   "nameEs": "Katarina",
+   "nameEn": "Katarina",
+   "cost": 1,
+   "icon": "icons/DA_Katarina19.webp"
+  },
+  {
+   "id": "DA_Kayn19",
+   "nameEs": "Kayn",
+   "nameEn": "Kayn",
+   "cost": 1,
+   "icon": "icons/DA_Kayn19.webp"
+  },
+  {
+   "id": "DA_Kennen19",
+   "nameEs": "Kennen",
+   "nameEn": "Kennen",
+   "cost": 1,
+   "icon": "icons/DA_Kennen19.webp"
+  },
+  {
+   "id": "DA_Kobuko19",
+   "nameEs": "Kobuko",
+   "nameEn": "Kobuko",
+   "cost": 1,
+   "icon": "icons/DA_Kobuko19.webp"
+  },
+  {
+   "id": "DA_Lillia19",
+   "nameEs": "Lillia",
+   "nameEn": "Lillia",
+   "cost": 1,
+   "icon": "icons/DA_Lillia19.webp"
+  },
+  {
+   "id": "DA_Neeko19",
+   "nameEs": "Neeko",
+   "nameEn": "Neeko",
+   "cost": 1,
+   "icon": "icons/DA_Neeko19.webp"
+  },
+  {
+   "id": "DA_Olaf19",
+   "nameEs": "Olaf",
+   "nameEn": "Olaf",
+   "cost": 1,
+   "icon": "icons/DA_Olaf19.webp"
+  },
+  {
+   "id": "DA_Sett19",
+   "nameEs": "Sett",
+   "nameEn": "Sett",
+   "cost": 1,
+   "icon": "icons/DA_Sett19.webp"
+  },
+  {
+   "id": "DA_Taric19",
+   "nameEs": "Taric",
+   "nameEn": "Taric",
+   "cost": 1,
+   "icon": "icons/DA_Taric19.webp"
+  },
+  {
+   "id": "DA_Varus19",
+   "nameEs": "Varus",
+   "nameEn": "Varus",
+   "cost": 1,
+   "icon": "icons/DA_Varus19.webp"
+  },
+  {
+   "id": "DA_Yunara19",
+   "nameEs": "Yunara",
+   "nameEn": "Yunara",
+   "cost": 1,
+   "icon": "icons/DA_Yunara19.webp"
+  },
+  {
+   "id": "DA_Ziggs19",
+   "nameEs": "Ziggs",
+   "nameEn": "Ziggs",
+   "cost": 1,
+   "icon": "icons/DA_Ziggs19.webp"
+  },
+  {
+   "id": "DA_Zoe19",
+   "nameEs": "Zoe",
+   "nameEn": "Zoe",
+   "cost": 1,
+   "icon": "icons/DA_Zoe19.webp"
+  },
+  {
+   "id": "DA_Annie19",
+   "nameEs": "Annie",
+   "nameEn": "Annie",
+   "cost": 2,
+   "icon": "icons/DA_Annie19.webp"
+  },
+  {
+   "id": "DA_Ashe19",
+   "nameEs": "Ashe",
+   "nameEn": "Ashe",
+   "cost": 2,
+   "icon": "icons/DA_Ashe19.webp"
+  },
+  {
+   "id": "DA_Camille19",
+   "nameEs": "Camille",
+   "nameEn": "Camille",
+   "cost": 2,
+   "icon": "icons/DA_Camille19.webp"
+  },
+  {
+   "id": "DA_Ezreal19",
+   "nameEs": "Ezreal",
+   "nameEn": "Ezreal",
+   "cost": 2,
+   "icon": "icons/DA_Ezreal19.webp"
+  },
+  {
+   "id": "DA_Gragas19",
+   "nameEs": "Gragas",
+   "nameEn": "Gragas",
+   "cost": 2,
+   "icon": "icons/DA_Gragas19.webp"
+  },
+  {
+   "id": "DA_Illaoi19",
+   "nameEs": "Illaoi",
+   "nameEn": "Illaoi",
+   "cost": 2,
+   "icon": "icons/DA_Illaoi19.webp"
+  },
+  {
+   "id": "DA_Jax19",
+   "nameEs": "Jax",
+   "nameEn": "Jax",
+   "cost": 2,
+   "icon": "icons/DA_Jax19.webp"
+  },
+  {
+   "id": "DA_Karthus19",
+   "nameEs": "Karthus",
+   "nameEn": "Karthus",
+   "cost": 2,
+   "icon": "icons/DA_Karthus19.webp"
+  },
+  {
+   "id": "DA_Lucian19",
+   "nameEs": "Lucian",
+   "nameEn": "Lucian",
+   "cost": 2,
+   "icon": "icons/DA_Lucian19.webp"
+  },
+  {
+   "id": "DA_Lulu19",
+   "nameEs": "Lulu",
+   "nameEn": "Lulu",
+   "cost": 2,
+   "icon": "icons/DA_Lulu19.webp"
+  },
+  {
+   "id": "DA_Lux19",
+   "nameEs": "Lux",
+   "nameEn": "Lux",
+   "cost": 2,
+   "icon": "icons/DA_Lux19.webp"
+  },
+  {
+   "id": "DA_Nasus19",
+   "nameEs": "Nasus",
+   "nameEn": "Nasus",
+   "cost": 2,
+   "icon": "icons/DA_Nasus19.webp"
+  },
+  {
+   "id": "DA_Qiyana19",
+   "nameEs": "Qiyana",
+   "nameEn": "Qiyana",
+   "cost": 2,
+   "icon": "icons/DA_Qiyana19.webp"
+  },
+  {
+   "id": "DA_RenataGlasc19",
+   "nameEs": "Renata Glasc",
+   "nameEn": "Renata Glasc",
+   "cost": 2,
+   "icon": "icons/DA_RenataGlasc19.webp"
+  },
+  {
+   "id": "DA_Renekton19",
+   "nameEs": "Renekton",
+   "nameEn": "Renekton",
+   "cost": 2,
+   "icon": "icons/DA_Renekton19.webp"
+  },
+  {
+   "id": "DA_Samira19",
+   "nameEs": "Samira",
+   "nameEn": "Samira",
+   "cost": 2,
+   "icon": "icons/DA_Samira19.webp"
+  },
+  {
+   "id": "DA_Seraphine19_Indie",
+   "nameEs": "Seraphine",
+   "nameEn": "Seraphine",
+   "cost": 2,
+   "icon": "icons/DA_Seraphine19_Indie.webp"
+  },
+  {
+   "id": "DA_Tristana19",
+   "nameEs": "Tristana",
+   "nameEn": "Tristana",
+   "cost": 2,
+   "icon": "icons/DA_Tristana19.webp"
+  },
+  {
+   "id": "DA_Amumu19",
+   "nameEs": "Amumu",
+   "nameEn": "Amumu",
+   "cost": 3,
+   "icon": "icons/DA_Amumu19.webp"
+  },
+  {
+   "id": "DA_Bard19",
+   "nameEs": "Bardo",
+   "nameEn": "Bard",
+   "cost": 3,
+   "icon": "icons/DA_Bard19.webp"
+  },
+  {
+   "id": "DA_Braum19",
+   "nameEs": "Braum",
+   "nameEn": "Braum",
+   "cost": 3,
+   "icon": "icons/DA_Braum19.webp"
+  },
+  {
+   "id": "DA_Briar19",
+   "nameEs": "Briar",
+   "nameEn": "Briar",
+   "cost": 3,
+   "icon": "icons/DA_Briar19.webp"
+  },
+  {
+   "id": "DA_Draven19",
+   "nameEs": "Draven",
+   "nameEn": "Draven",
+   "cost": 3,
+   "icon": "icons/DA_Draven19.webp"
+  },
+  {
+   "id": "DA_Ekko19",
+   "nameEs": "Ekko",
+   "nameEn": "Ekko",
+   "cost": 3,
+   "icon": "icons/DA_Ekko19.webp"
+  },
+  {
+   "id": "DA_Evelynn19",
+   "nameEs": "Evelynn",
+   "nameEn": "Evelynn",
+   "cost": 3,
+   "icon": "icons/DA_Evelynn19.webp"
+  },
+  {
+   "id": "DA_Galio19",
+   "nameEs": "Galio",
+   "nameEn": "Galio",
+   "cost": 3,
+   "icon": "icons/DA_Galio19.webp"
+  },
+  {
+   "id": "DA_KSante19",
+   "nameEs": "K'Sante",
+   "nameEn": "K'Sante",
+   "cost": 3,
+   "icon": "icons/DA_KSante19.webp"
+  },
+  {
+   "id": "DA_Kaisa19",
+   "nameEs": "Kai'Sa",
+   "nameEn": "Kai'Sa",
+   "cost": 3,
+   "icon": "icons/DA_Kaisa19.webp"
+  },
+  {
+   "id": "DA_Malzahar19",
+   "nameEs": "Malzahar",
+   "nameEn": "Malzahar",
+   "cost": 3,
+   "icon": "icons/DA_Malzahar19.webp"
+  },
+  {
+   "id": "DA_Senna19",
+   "nameEs": "Senna",
+   "nameEn": "Senna",
+   "cost": 3,
+   "icon": "icons/DA_Senna19.webp"
+  },
+  {
+   "id": "DA_Swain19",
+   "nameEs": "Swain",
+   "nameEn": "Swain",
+   "cost": 3,
+   "icon": "icons/DA_Swain19.webp"
+  },
+  {
+   "id": "DA_Syndra19",
+   "nameEs": "Syndra",
+   "nameEn": "Syndra",
+   "cost": 3,
+   "icon": "icons/DA_Syndra19.webp"
+  },
+  {
+   "id": "DA_Tibbers19",
+   "nameEs": "Tibbers",
+   "nameEn": "Tibbers",
+   "cost": 3,
+   "icon": "icons/DA_Tibbers19.webp"
+  },
+  {
+   "id": "DA_Viego19",
+   "nameEs": "Viego",
+   "nameEn": "Viego",
+   "cost": 3,
+   "icon": "icons/DA_Viego19.webp"
+  },
+  {
+   "id": "DA_19_Ahri",
+   "nameEs": "Ahri",
+   "nameEn": "Ahri",
+   "cost": 4,
+   "icon": "icons/DA_19_Ahri.webp"
+  },
+  {
+   "id": "DA_Alistar19",
+   "nameEs": "Alistar",
+   "nameEn": "Alistar",
+   "cost": 4,
+   "icon": "icons/DA_Alistar19.webp"
+  },
+  {
+   "id": "DA_Alune19",
+   "nameEs": "Alune",
+   "nameEn": "Alune",
+   "cost": 4,
+   "icon": "icons/DA_Alune19.webp"
+  },
+  {
+   "id": "DA_Aurora19",
+   "nameEs": "Aurora",
+   "nameEn": "Aurora",
+   "cost": 4,
+   "icon": "icons/DA_Aurora19.webp"
+  },
+  {
+   "id": "DA_Garen19",
+   "nameEs": "Garen",
+   "nameEn": "Garen",
+   "cost": 4,
+   "icon": "icons/DA_Garen19.webp"
+  },
+  {
+   "id": "DA_Graves19",
+   "nameEs": "Graves",
+   "nameEn": "Graves",
+   "cost": 4,
+   "icon": "icons/DA_Graves19.webp"
+  },
+  {
+   "id": "DA_Jhin19",
+   "nameEs": "Jhin",
+   "nameEn": "Jhin",
+   "cost": 4,
+   "icon": "icons/DA_Jhin19.webp"
+  },
+  {
+   "id": "DA_Jinx19",
+   "nameEs": "Jinx",
+   "nameEn": "Jinx",
+   "cost": 4,
+   "icon": "icons/DA_Jinx19.webp"
+  },
+  {
+   "id": "DA_Kayle19",
+   "nameEs": "Kayle",
+   "nameEn": "Kayle",
+   "cost": 4,
+   "icon": "icons/DA_Kayle19.webp"
+  },
+  {
+   "id": "DA_Leona19",
+   "nameEs": "Leona",
+   "nameEn": "Leona",
+   "cost": 4,
+   "icon": "icons/DA_Leona19.webp"
+  },
+  {
+   "id": "DA_Locke19",
+   "nameEs": "Locke",
+   "nameEn": "Locke",
+   "cost": 4,
+   "icon": "icons/DA_Locke19.webp"
+  },
+  {
+   "id": "DA_Mel19",
+   "nameEs": "Mel",
+   "nameEn": "Mel",
+   "cost": 4,
+   "icon": "icons/DA_Mel19.webp"
+  },
+  {
+   "id": "DA_Shyvana19",
+   "nameEs": "Shyvana",
+   "nameEn": "Shyvana",
+   "cost": 4,
+   "icon": "icons/DA_Shyvana19.webp"
+  },
+  {
+   "id": "DA_Thresh19",
+   "nameEs": "Thresh",
+   "nameEn": "Thresh",
+   "cost": 4,
+   "icon": "icons/DA_Thresh19.webp"
+  },
+  {
+   "id": "DA_Vayne19",
+   "nameEs": "Vayne",
+   "nameEn": "Vayne",
+   "cost": 4,
+   "icon": "icons/DA_Vayne19.webp"
+  },
+  {
+   "id": "DA_Wukong19",
+   "nameEs": "Wukong",
+   "nameEn": "Wukong",
+   "cost": 4,
+   "icon": "icons/DA_Wukong19.webp"
+  },
+  {
+   "id": "DA_Xayah19",
+   "nameEs": "Xayah",
+   "nameEn": "Xayah",
+   "cost": 4,
+   "icon": "icons/DA_Xayah19.webp"
+  },
+  {
+   "id": "DA_Yasuo19",
+   "nameEs": "Yasuo",
+   "nameEn": "Yasuo",
+   "cost": 4,
+   "icon": "icons/DA_Yasuo19.webp"
+  },
+  {
+   "id": "DA_Yone19",
+   "nameEs": "Yone",
+   "nameEn": "Yone",
+   "cost": 4,
+   "icon": "icons/DA_Yone19.webp"
+  },
+  {
+   "id": "DA_Yorick19",
+   "nameEs": "Yorick",
+   "nameEn": "Yorick",
+   "cost": 4,
+   "icon": "icons/DA_Yorick19.webp"
+  },
+  {
+   "id": "DA_Yuumi19",
+   "nameEs": "Yuumi",
+   "nameEn": "Yuumi",
+   "cost": 4,
+   "icon": "icons/DA_Yuumi19.webp"
+  },
+  {
+   "id": "DA_Zac19",
+   "nameEs": "Zac",
+   "nameEn": "Zac",
+   "cost": 4,
+   "icon": "icons/DA_Zac19.webp"
+  },
+  {
+   "id": "DA_Akali_TrueDamage19",
+   "nameEs": "Akali",
+   "nameEn": "Akali",
+   "cost": 5,
+   "icon": "icons/DA_Akali_TrueDamage19.webp"
+  },
+  {
+   "id": "DA_AkaliKDA19",
+   "nameEs": "Akali",
+   "nameEn": "Akali",
+   "cost": 5,
+   "icon": "icons/DA_AkaliKDA19.webp"
+  },
+  {
+   "id": "DA_Aphelios19",
+   "nameEs": "Aphelios",
+   "nameEn": "Aphelios",
+   "cost": 5,
+   "icon": "icons/DA_Aphelios19.webp"
+  },
+  {
+   "id": "DA_DrMundo19",
+   "nameEs": "Dr. Mundo",
+   "nameEn": "Dr. Mundo",
+   "cost": 5,
+   "icon": "icons/DA_DrMundo19.webp"
+  },
+  {
+   "id": "DA_Gwen19",
+   "nameEs": "Gwen",
+   "nameEn": "Gwen",
+   "cost": 5,
+   "icon": "icons/DA_Gwen19.webp"
+  },
+  {
+   "id": "DA_Janna19",
+   "nameEs": "Janna",
+   "nameEn": "Janna",
+   "cost": 5,
+   "icon": "icons/DA_Janna19.webp"
+  },
+  {
+   "id": "DA_LeeSin19",
+   "nameEs": "Lee Sin",
+   "nameEn": "Lee Sin",
+   "cost": 5,
+   "icon": "icons/DA_LeeSin19.webp"
+  },
+  {
+   "id": "DA_MissFortune19",
+   "nameEs": "Miss Fortune",
+   "nameEn": "Miss Fortune",
+   "cost": 5,
+   "icon": "icons/DA_MissFortune19.webp"
+  },
+  {
+   "id": "DA_Mordekaiser19",
+   "nameEs": "Mordekaiser",
+   "nameEn": "Mordekaiser",
+   "cost": 5,
+   "icon": "icons/DA_Mordekaiser19.webp"
+  },
+  {
+   "id": "DA_Nidalee19",
+   "nameEs": "Nidalee",
+   "nameEn": "Nidalee",
+   "cost": 5,
+   "icon": "icons/DA_Nidalee19.webp"
+  },
+  {
+   "id": "DA_Nunu19",
+   "nameEs": "Nunu y Willump",
+   "nameEn": "Nunu & Willump",
+   "cost": 5,
+   "icon": "icons/DA_Nunu19.webp"
+  },
+  {
+   "id": "DA_Pyke19",
+   "nameEs": "Pyke",
+   "nameEn": "Pyke",
+   "cost": 5,
+   "icon": "icons/DA_Pyke19.webp"
+  },
+  {
+   "id": "DA_Rell19",
+   "nameEs": "Rell",
+   "nameEn": "Rell",
+   "cost": 5,
+   "icon": "icons/DA_Rell19.webp"
+  },
+  {
+   "id": "DA_Taliyah19",
+   "nameEs": "Taliyah",
+   "nameEn": "Taliyah",
+   "cost": 5,
+   "icon": "icons/DA_Taliyah19.webp"
+  },
+  {
+   "id": "DA_Teemo19",
+   "nameEs": "Teemo",
+   "nameEn": "Teemo",
+   "cost": 5,
+   "icon": "icons/DA_Teemo19.webp"
+  },
+  {
+   "id": "DA_TwistedFate19",
+   "nameEs": "Twisted Fate",
+   "nameEn": "Twisted Fate",
+   "cost": 5,
+   "icon": "icons/DA_TwistedFate19.webp"
+  },
+  {
+   "id": "DA_Vi19",
+   "nameEs": "Vi",
+   "nameEn": "Vi",
+   "cost": 5,
+   "icon": "icons/DA_Vi19.webp"
+  },
+  {
+   "id": "DA_Vladimir19",
+   "nameEs": "Vladimir",
+   "nameEn": "Vladimir",
+   "cost": 5,
+   "icon": "icons/DA_Vladimir19.webp"
+  },
+  {
+   "id": "DA_Zeri19",
+   "nameEs": "Zeri",
+   "nameEn": "Zeri",
+   "cost": 5,
+   "icon": "icons/DA_Zeri19.webp"
+  },
+  {
+   "id": "DA_BaronNashor19",
+   "nameEs": "Barón Nashor",
+   "nameEn": "Baron Nashor",
+   "cost": 7,
+   "icon": "icons/DA_BaronNashor19.webp"
+  },
+  {
+   "id": "DA_Rakan19",
+   "nameEs": "Rakan",
+   "nameEn": "Rakan",
+   "cost": 7,
+   "icon": "icons/DA_Rakan19.webp"
+  },
+  {
+   "id": "DA_Smeech19",
+   "nameEs": "Smeech",
+   "nameEn": "Smeech",
+   "cost": 7,
+   "icon": "icons/DA_Smeech19.webp"
+  },
+  {
+   "id": "DA_Sona19",
+   "nameEs": "Sona",
+   "nameEn": "Sona",
+   "cost": 7,
+   "icon": "icons/DA_Sona19.webp"
+  }
+ ]
+}

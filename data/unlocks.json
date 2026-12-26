@@ -1,0 +1,165 @@
+{
+ "schemaVersion": 1,
+ "set": 19,
+ "checkedAt": "2026-12-26",
+ "sources": [
+  "OP.GG",
+  "Hex and Roll",
+  "PivotTFT"
+ ],
+ "units": [
+  {
+   "unitId": "DA_Kobuko19",
+   "how": "Ziggs a 2 estrellas con 1 ítem"
+  },
+  {
+   "unitId": "DA_Ashe19",
+   "how": "2 ítems en una ficha de Pop Playero",
+   "tip": "Se puede lograr en la Etapa 1"
+  },
+  {
+   "unitId": "DA_Lulu19",
+   "how": "Con Hyperpop activo, tus Hyperpop lanzan 10 habilidades",
+   "tip": "Suele venir después de Kobuko; búscala antes de 3-2"
+  },
+  {
+   "unitId": "DA_Samira19",
+   "how": "2 ítems en una ficha de Sinfonía, Renegado o Tirotruco",
+   "tip": "Etapa 2, con tus primeros ítems AD"
+  },
+  {
+   "unitId": "DA_Seraphine19_Indie",
+   "how": "Actualiza la tienda 4 veces antes del carrusel de Etapa 2",
+   "tip": "Solo se puede al principio: si pasa el carrusel, se pierde"
+  },
+  {
+   "unitId": "DA_Tristana19",
+   "how": "5 bajas con Hyperpop activo"
+  },
+  {
+   "unitId": "DA_Evelynn19",
+   "how": "3 campeones distintos de K/DA o Renegado",
+   "tip": "Se puede lograr en la Etapa 1"
+  },
+  {
+   "unitId": "DA_Tibbers19",
+   "how": "Annie a 2 estrellas con 1 ítem"
+  },
+  {
+   "unitId": "DA_Alistar19",
+   "level": 7,
+   "how": "Cota de Malla en una ficha con rol hechicero o tirador"
+  },
+  {
+   "unitId": "DA_Alune19",
+   "level": 7,
+   "how": "4 campeones distintos de Heartsteel o Prodigio"
+  },
+  {
+   "unitId": "DA_Jinx19",
+   "level": 7,
+   "how": "3 ítems en una ficha de Ionic Spark o Hitazos",
+   "tip": "Ten los 3 ítems listos al llegar a nivel 7"
+  },
+  {
+   "unitId": "DA_Kayle19",
+   "level": 7,
+   "how": "4 campeones distintos de Pentakill o Atacante Veloz",
+   "tip": "Guarda las fichas desde la Etapa 2 para tenerlas al llegar a 7"
+  },
+  {
+   "unitId": "DA_Vayne19",
+   "level": 7,
+   "how": "5 niveles de estrella distintos entre Rock y Tirotruco",
+   "tip": "Cuentan estrellas, no copias: guarda parejas desde la Etapa 2"
+  },
+  {
+   "unitId": "DA_Yasuo19",
+   "level": 7,
+   "how": "6 niveles de estrella distintos entre True Damage y Fulminador"
+  },
+  {
+   "unitId": "DA_Zac19",
+   "level": 7,
+   "how": "5 campeones distintos de Pop Playero o Coloso",
+   "tip": "Cuentan campeones, no estrellas. Hazlo cuando ya puedas jugarlo"
+  },
+  {
+   "unitId": "DA_Thresh19",
+   "how": "275 segundos de enemigos Cautivados por Sinfonía",
+   "tip": "Empieza en la Etapa 2: es lento. Renata con ítem de maná lo acelera"
+  },
+  {
+   "unitId": "DA_Wukong19",
+   "how": "Tus aliados hacen 25.000 de daño con Xayah en el tablero"
+  },
+  {
+   "unitId": "DA_AkaliKDA19",
+   "how": "12 niveles de estrella distintos de K/DA, sin haber desbloqueado la de True Damage"
+  },
+  {
+   "unitId": "DA_Akali_TrueDamage19",
+   "how": "Gana 320 de Bling de True Damage, sin haber desbloqueado la de K/DA"
+  },
+  {
+   "unitId": "DA_Aphelios19",
+   "how": "Alune o Yone a 2 estrellas"
+  },
+  {
+   "unitId": "DA_Gwen19",
+   "how": "Los fans de Ionic Spark animan 250 veces"
+  },
+  {
+   "unitId": "DA_Janna19",
+   "how": "Gana 25 de oro de interés con Xayah en el tablero"
+  },
+  {
+   "unitId": "DA_LeeSin19",
+   "how": "Haz 40 de daño a jugadores con Xayah en el tablero"
+  },
+  {
+   "unitId": "DA_Mordekaiser19",
+   "how": "9 niveles de estrella distintos de Pentakill",
+   "tip": "Guarda cada copia de Pentakill hasta 2 estrellas desde la Etapa 2"
+  },
+  {
+   "unitId": "DA_Pyke19",
+   "level": 7,
+   "how": "Termina un combate con 85 de oro o más"
+  },
+  {
+   "unitId": "DA_Taliyah19",
+   "how": "Empieza el combate con un campeón de cada coste en casillas de Pop Playero"
+  },
+  {
+   "unitId": "DA_Teemo19",
+   "how": "Junta 900 de Hype de Hyperpop"
+  },
+  {
+   "unitId": "DA_Vladimir19",
+   "level": 8,
+   "how": "Un solo campeón en tus dos primeras filas durante un combate",
+   "tip": "Reordena el tablero por una ronda y vuelve atrás"
+  },
+  {
+   "unitId": "DA_BaronNashor19",
+   "how": "Reúne a los 5 miembros de su conjunto y haz 60.000 de daño con tu Malzahar más fuerte"
+  },
+  {
+   "unitId": "DA_Rakan19",
+   "level": 8,
+   "how": "En nivel 8 o más, gana 4 combates seguidos o pierde 3 seguidos"
+  },
+  {
+   "unitId": "DA_Smeech19",
+   "level": 9,
+   "how": "Activa 9 rasgos no únicos a la vez",
+   "tip": "Basta una ronda. Después vuelve a tu tablero"
+  },
+  {
+   "unitId": "DA_Sona19",
+   "level": 10,
+   "how": "Tus campeones Collab son inspirados 20 veces contra jugadores"
+  }
+ ]
+}
